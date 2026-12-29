@@ -365,6 +365,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  const wa=text=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
  document.querySelectorAll('[data-wa]').forEach(a=>a.href=wa('Hi, I want to know about your services.'));
 
+ // Many computers have no email app set up, so open Gmail there. Phones keep the normal email link.
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{
+  a.href='https://mail.google.com/mail/?view=cm&fs=1&to='+a.href.slice(7)+'&su='+encodeURIComponent('Enquiry from the website');
+  a.target='_blank';a.rel='noopener';
+ });
+
  const setMenu=open=>{$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',open)};
  $('menu').addEventListener('click',()=>setMenu(!$('nav').classList.contains('open')));
  $('nav').addEventListener('click',()=>setMenu(false));
