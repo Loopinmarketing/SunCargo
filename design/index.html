@@ -65,8 +65,7 @@ svg{display:block}
 
 /* Contact form */
 form,.done{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,34px)}
-.c2{grid-column:span 2}.c3{grid-column:span 3}
-form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .wide{grid-column:1/-1}
 label,legend{display:block;font-weight:600;font-size:16px;margin-bottom:6px;padding:0}
 label i{font-style:normal;font-weight:400;color:var(--soft)}
@@ -152,14 +151,12 @@ details p{padding:0 40px 22px 0;max-width:62ch}
 .branch{display:grid;gap:20px}
 #contact{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
 @media(min-width:821px){
- #contact .head{max-width:none;margin-bottom:14px;gap:3px}
- #contact .head p{font-size:17px}
- #contact textarea{min-height:72px;height:72px}
+ #contact .head{margin-bottom:20px;gap:8px}
  #contact form{padding:22px 26px;gap:12px 18px}
  #contact .branch{gap:14px}
- #contact .branch article{padding:13px 24px 15px;gap:4px}
+ #contact .branch article{padding:16px 24px 18px;gap:6px}
  #contact .branch h3{font-size:26px}
- #contact .branch .btn{min-height:42px;padding-block:7px}
+ #contact .branch .btn{min-height:44px;padding-block:8px}
 }
 .branch article{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;gap:10px}
 .branch h3{font-size:30px;color:var(--navy)}
@@ -177,6 +174,8 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:var(--gold);text-d
 footer nav{display:grid;grid-template-columns:repeat(2,max-content);gap:4px 32px;align-content:start}footer nav b{grid-column:1/-1;margin-bottom:4px}footer nav a{padding:5px 0}
 .reachus{display:grid;gap:6px;align-content:start;justify-items:start}.reachus a{display:flex;align-items:center;gap:10px;padding:5px 0;font-weight:600;overflow-wrap:anywhere}
 footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;margin:0;max-width:none;font-size:14px}
+.mail{color:#fff;font-weight:700;text-underline-offset:4px;overflow-wrap:anywhere}
+.mail:hover{color:var(--gold)}
 /* Floating WhatsApp button; phones use the bottom bar instead */
 .float{position:fixed;right:24px;bottom:24px;z-index:25;display:flex;align-items:center;gap:10px;text-decoration:none;pointer-events:none;animation:float-in .6s cubic-bezier(.2,0,0,1) 1s both}
 .float i{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:auto;transition:transform .25s cubic-bezier(.2,0,0,1),box-shadow .25s ease-out}
@@ -223,7 +222,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .hero{min-height:calc(100svh - 149px);align-items:flex-start}.hero .wrap{padding-block:36px}
  .photo img{top:auto;bottom:72px;width:100%;height:58%;-webkit-mask-image:linear-gradient(transparent,#000 38%);mask-image:linear-gradient(transparent,#000 38%)}
  .hero .btn{flex:1 1 100%}
- form{grid-template-columns:minmax(0,1fr)}.c2,.c3{grid-column:auto}
+ form{grid-template-columns:minmax(0,1fr)}
  footer .wrap{grid-template-columns:minmax(0,1fr)}
  .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
  .bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
@@ -324,23 +323,22 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
 
 <section class="band contact" id="contact">
  <div class="wrap">
-  <div class="head"><h2>Planning a Move? Let's Talk.</h2><p>Tell us what you need to move and where it's going. Whether it's household belongings, business goods or a vehicle, get in touch with our team to discuss the details.</p><p>Fill in the form below or call us directly. We'll get back to you and help you take the next step.</p></div>
+  <div class="head"><h2>Contact us</h2><p>Send us a message, call the office near you, or email <a class="mail" href="mailto:suncargopb2026@gmail.com">suncargopb2026@gmail.com</a></p></div>
   <div class="reach">
   <div class="ask">
    <form id="form" novalidate>
-    <div class="c2"><label for="name">Name</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-    <div class="c2"><label for="phone">Mobile Number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
-    <div class="c2"><label for="email">Email Address <i>(Optional)</i></label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
-    <div class="c3"><label for="service">What do you need help with?</label><select id="service"><option>Home Shifting</option><option>Logistics</option><option>Vehicle Transport</option><option>Other Enquiry</option></select></div>
-    <div class="c3"><label for="route">From and To</label><select id="route"><option>Chennai to Andaman</option><option>Andaman to Chennai</option></select></div>
-    <div class="wide"><label for="message">Message</label><textarea id="message" rows="3" maxlength="1000" aria-describedby="e-message"></textarea><p class="err" id="e-message"></p></div>
-    <div class="wide"><button class="btn gold">Send Enquiry</button><p class="note">Your details will only be used to respond to your enquiry.</p></div>
+    <div><label for="name">Name</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+    <div><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+    <div><label for="email">Email <i>(optional)</i></label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+    <div><label for="service">Service</label><select id="service"><option>Home Shifting</option><option>Logistics</option><option>Vehicle Transport</option><option>Other</option></select></div>
+    <div class="wide"><label for="message">Message</label><textarea id="message" rows="4" maxlength="1000" aria-describedby="e-message" placeholder="Tell us how we can help"></textarea><p class="err" id="e-message"></p></div>
+    <div class="wide"><button class="btn gold">Send message</button><p class="note">We use your details only to reply to you.</p></div>
    </form>
-   <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your enquiry.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New enquiry</button></div></div>
+   <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your message.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New message</button></div></div>
   </div>
   <div class="branch">
-   <article><h3>Chennai Office</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
-   <article><h3>Andaman Office</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
+   <article><h3>Chennai</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
+   <article><h3>Andaman</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
   </div>
   </div>
  </div>
@@ -390,7 +388,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
   if(bad.length){$(bad[0]).focus();return}
   const lines=['Hi Sun Cargo,','Name: '+$('name').value.trim(),'Mobile: '+mobile()];
   if($('email').value.trim())lines.push('Email: '+$('email').value.trim());
-  lines.push('Service: '+$('service').value,'Route: '+$('route').value,'Message: '+$('message').value.trim());
+  lines.push('Service: '+$('service').value,'Message: '+$('message').value.trim());
   $('sendwa').href=wa(lines.join('\n'));
   $('form').hidden=true;$('done').hidden=false;$('done').focus();
  });
