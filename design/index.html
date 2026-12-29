@@ -155,6 +155,17 @@ footer{background:rgba(7,31,80,.92);color:#d3e4f8;padding-block:36px;font-size:1
 footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
 footer b{color:#fff}
 footer p:last-child{flex-basis:100%;font-size:14px}
+/* Floating WhatsApp button; phones use the bottom bar instead */
+.float{position:fixed;right:24px;bottom:24px;z-index:25;display:flex;align-items:center;gap:10px;text-decoration:none;pointer-events:none;animation:float-in .6s cubic-bezier(.2,0,0,1) 1s both}
+.float i{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:auto;transition:transform .25s cubic-bezier(.2,0,0,1),box-shadow .25s ease-out}
+.float i::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;opacity:0;animation:float-pulse 4s ease-out 2.5s infinite}
+.float svg{width:32px;height:32px;fill:currentColor}
+.float span{padding:8px 14px;border-radius:99px;background:var(--deep);border:1px solid #35528c;color:#fff;font-size:15px;font-weight:600;white-space:nowrap;opacity:0;transform:translateX(10px);transition:opacity .25s ease-out,transform .25s cubic-bezier(.2,0,0,1)}
+.float:hover i,.float:focus-visible i{transform:scale(1.08);box-shadow:0 12px 28px rgba(37,211,102,.35)}
+.float:hover span,.float:focus-visible span{opacity:1;transform:none}
+.float:active i{transform:scale(.94)}
+@keyframes float-in{from{opacity:0;transform:translateY(24px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes float-pulse{0%{opacity:.7;transform:scale(1)}40%,100%{opacity:0;transform:scale(1.55)}}
 .bar{display:none}
 
 @media(max-width:1120px){
@@ -177,6 +188,7 @@ footer p:last-child{flex-basis:100%;font-size:14px}
  .serv article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
 }
 @media(max-width:600px){
+ .float{display:none}
  body{padding-bottom:72px}
  .brand img{width:56px}
  .hero{min-height:calc(100svh - 149px);align-items:flex-start}.hero .wrap{padding-block:36px}
@@ -191,7 +203,7 @@ footer p:last-child{flex-basis:100%;font-size:14px}
  .photo img{animation:sail 18s ease-in-out infinite alternate}
  @keyframes sail{from{transform:scale(1.06) translate(-2%,1.5%)}to{transform:scale(1.18) translate(3%,-2%)}}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.float,.float i::after{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -263,7 +275,7 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 
 <section class="band faq" id="faq">
  <div class="wrap">
-  <div><h2>Questions before you book</h2><p style="margin-top:14px">Draft answers, to be confirmed by Sun Cargo before launch.</p><a class="btn white" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp</a></div>
+  <div><h2>Questions before you book</h2><p style="margin-top:14px">Draft answers, to be confirmed by Sun Cargo before launch.</p><a class="btn gold" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp</a></div>
   <div>
    <details open><summary>How long does it take?</summary><p>Logistics between Chennai and Andaman depends on the sailing date, port handling and weather. Home shifting within Andaman depends on the distance and how much you are moving. We share the expected dates when we confirm your booking.</p></details>
    <details><summary>Do you pack everything for me?</summary><p>Yes. Our team can pack your household items at your door. Tell us about fragile or valuable things in advance.</p></details>
@@ -291,8 +303,8 @@ footer p:last-child{flex-basis:100%;font-size:14px}
    <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your message.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New message</button></div></div>
   </div>
   <div class="branch">
-   <article><h3>Chennai</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
-   <article><h3>Andaman</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
+   <article><h3>Chennai</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
+   <article><h3>Andaman</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
   </div>
   </div>
  </div>
@@ -302,12 +314,14 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 
 <footer><div class="wrap"><p><b>Sun Cargo Packers and Movers</b><br>Logistics between Chennai and Andaman. Home shifting and transport within Andaman.</p><p>Safe move and grow your business</p><p>© 2026 Sun Cargo Packers and Movers. Design preview.</p></div></footer>
 
+<a class="float" data-wa href="#contact" target="_blank" rel="noopener" aria-label="Chat with Sun Cargo on WhatsApp"><span aria-hidden="true">Chat with us</span><i><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
+
 <div class="bar"><a class="btn gold" href="tel:+919840233238"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>Call</a><a class="btn wa" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
 
 <script>
 {
- // Provisional: confirm with the client which number uses WhatsApp.
- const WHATSAPP='919840233238';
+ // WhatsApp number for every WhatsApp button (Andaman office).
+ const WHATSAPP='919474280777';
  const $=id=>document.getElementById(id);
  const wa=text=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
  document.querySelectorAll('[data-wa]').forEach(a=>a.href=wa('Hi, I want to know about your services.'));
