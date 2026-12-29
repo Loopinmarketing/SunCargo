@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sun Cargo homepage</title>
+<meta name="claude:search" content="Homepage design preview for a packers and movers business shipping goods between Chennai and Andaman and moving homes within Andaman. A photo of a container ship at sea leads into a contact form, services, moving steps, photos, FAQ and branch contacts. Navy, gold and sky blue website mock-up.">
+<meta name="description" content="Logistics between Chennai and Andaman, plus home shifting and local transport within Andaman. Sun Cargo Packers and Movers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Red+Hat+Display:wght@700;800;900&display=swap">
+<style>
+:root{color-scheme:light;--navy:#0b2f73;--deep:#071f50;--gold:#f7ae24;--sky:#a9dcf5;--mist:#e9f6fd;--ink:#0c1f42;--soft:#46587a;--line:#cbdcec;--red:#b3261e;--wa:#0f7a43}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,56px);font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(29px,3.4vw,42px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:23px;font-weight:800}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%}
+svg{display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+.band{padding-block:clamp(56px,7vw,100px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:2px solid transparent;border-radius:12px;font:700 17px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.gold{background:var(--gold);color:var(--deep)}.gold:hover{background:#ffbf47}
+.white{background:#fff;color:var(--navy);border-color:var(--navy)}.white:hover{background:var(--mist)}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:#0b6637}
+.ico{width:22px;height:22px;flex:none;fill:currentColor}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:50;background:#fff;padding:12px}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:66px;height:auto}
+.brand b{display:block;font:900 23px/1 "Red Hat Display",sans-serif;color:var(--navy)}
+.brand span span{font-size:14px;font-weight:600;color:var(--soft)}
+.top nav{display:flex;align-items:center;gap:24px;white-space:nowrap}
+.top nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.top nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
+.top nav .cta{background:var(--gold);color:var(--deep);border-radius:12px;padding:11px 22px;font-weight:700}
+.top nav .cta:hover{background:#ffbf47;color:var(--deep);text-decoration:none}
+.menu{display:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);color:var(--navy);cursor:pointer}
+.menu svg{margin:auto}
+
+/* Ship photo: fixed behind the whole page */
+.photo{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--deep)}
+.photo img{position:absolute;right:0;top:0;display:block;width:80%;height:100%;object-fit:cover;object-position:50% 60%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+
+/* Hero */
+.hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - 77px))}
+.hero .wrap{width:100%;padding-block:48px}
+.hero h1{max-width:9.5em;text-wrap:wrap}
+.hero p{font-size:clamp(18px,1.6vw,21px);font-weight:500;margin:16px 0 26px;max-width:19em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+/* navy tint so text stays readable while the ship shows through */
+.over{color:#fff;background:linear-gradient(rgba(7,31,80,0),rgba(7,31,80,.68) 180px)}
+.over .head p{color:#e3edfb}
+
+/* Contact form */
+form,.done{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,34px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.wide{grid-column:1/-1}
+label,legend{display:block;font-weight:600;font-size:16px;margin-bottom:6px;padding:0}
+label i{font-style:normal;font-weight:400;color:var(--soft)}
+input,select,textarea{width:100%;min-height:50px;border:1.5px solid #8ea5c0;border-radius:10px;background:#fff;color:var(--ink);padding:11px 13px;font:400 17px/1.4 Figtree,sans-serif}
+textarea{min-height:110px;flex:1;resize:vertical}
+[aria-invalid=true]{border-color:var(--red);background:#fff6f5}
+.err{color:var(--red);font-size:15px;font-weight:600;margin-top:5px}.err:empty{display:none}
+form .btn{width:100%}
+.note{font-size:15px;color:var(--soft)}
+form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
+.done h3{font-size:30px}.done .acts{margin-top:22px}
+[hidden]{display:none!important}
+
+/* Services */
+.head{display:grid;gap:12px;max-width:44em;margin-bottom:clamp(28px,4vw,48px)}
+.head p{color:var(--soft);font-size:18px}
+.serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.serv article{border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.serv img{display:block;width:100%;height:auto;aspect-ratio:20/11;object-fit:cover}
+.serv div{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.serv a{margin-top:auto;font-weight:700;padding:12px 0 4px;text-underline-offset:5px;text-decoration-thickness:2px}
+.s1{background:var(--gold);color:var(--deep)}.s2{background:var(--navy);color:#fff}.s3{background:var(--sky);color:var(--deep)}
+
+/* Menu link lands on the heading, with all three cards in view */
+#services{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
+@media(min-width:821px) and (max-height:680px){
+ #services .head{max-width:none;margin-bottom:22px;gap:8px}
+ #services .serv img{aspect-ratio:5/2}
+ #services .serv div{padding-block:18px 20px}
+}
+
+/* Process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.steps li{position:relative;padding:92px 18px 0 0}
+.steps li::before{content:"";position:absolute;top:35px;left:0;right:0;border-top:4px dashed var(--gold)}
+.steps li:last-child::before{display:none}
+.steps svg{position:absolute;top:0;left:0;width:72px;height:72px;padding:17px;border-radius:50%;background:#fff;fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.steps li:last-child svg{background:var(--gold);stroke:var(--deep)}
+.steps p{color:#fff;margin-top:6px;font-size:16px}
+
+/* Why */
+.view{position:relative;border-radius:28px;overflow:hidden;height:clamp(480px,46vw,640px);background:var(--deep)}
+.view img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.view::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(7,31,80,.88),rgba(7,31,80,.5) 36%,transparent 62%)}
+.view h2{position:absolute;z-index:1;inset:clamp(32px,4.500vw,60px) 20px auto;text-align:center;color:#fff;font-size:clamp(34px,5vw,64px);font-weight:900}
+.points{position:relative;z-index:2;margin:-74px clamp(14px,4vw,56px) 0;background:var(--gold);color:var(--deep);border-radius:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:clamp(22px,2.600vw,34px) 0}
+.points div{padding:4px clamp(18px,2.400vw,34px)}
+.points div+div{border-left:2px solid #c98406}
+.points dt{font:800 22px/1.2 "Red Hat Display",sans-serif}
+.points dd{margin:6px 0 0;line-height:1.45}
+
+/* FAQ */
+.faq .wrap>div:last-child{background:#fff;color:var(--ink);border-radius:20px;padding:6px clamp(18px,2.500vw,32px)}
+.faq details:last-child{border-bottom:0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+.faq .btn{margin-top:22px}
+details{border-bottom:1.5px solid #5f9fc4}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:800 20px/1.3 "Red Hat Display",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:30px;line-height:.85;color:var(--navy)}
+[open]>summary::after{content:"\2212"}
+details p{padding:0 40px 22px 0;max-width:62ch}
+
+/* Menu link centres the heading and all six questions on screen */
+#faq{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(5px,(100vh - 617px)/2,var(--pad)) - 11px - var(--pad))}
+@media(max-width:820px){#faq{scroll-margin-top:calc(9px - var(--pad))}}
+
+/* Contact */
+.ask form{height:100%;align-content:start}
+.reach{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px;align-items:stretch}
+.branch{display:grid;gap:20px}
+#contact{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
+@media(min-width:821px){
+ #contact .head{margin-bottom:20px;gap:8px}
+ #contact form{padding:22px 26px;gap:12px 18px}
+ #contact .branch{gap:14px}
+ #contact .branch article{padding:16px 24px 18px;gap:6px}
+ #contact .branch h3{font-size:26px}
+ #contact .branch .btn{min-height:44px;padding-block:8px}
+}
+.branch article{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;gap:10px}
+.branch h3{font-size:30px;color:var(--navy)}
+.branch address{font-style:normal;max-width:36ch}
+.tel{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:auto}
+.tel a{font:800 23px/1.3 "Red Hat Display",sans-serif;text-decoration:none;padding:7px 0;white-space:nowrap}
+.tel a:hover{text-decoration:underline}
+footer{background:rgba(7,31,80,.92);color:#d3e4f8;padding-block:36px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer b{color:#fff}
+footer p:last-child{flex-basis:100%;font-size:14px}
+.bar{display:none}
+
+@media(max-width:1120px){
+ .menu{display:block}
+ .top nav{display:none;position:absolute;inset:100% 0 auto;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line)}
+ .top nav.open{display:flex}
+ .top nav a{padding:14px 0;font-size:19px}
+ .top nav .cta{margin-top:8px;padding:14px;text-align:center}
+ .top .wrap{gap:12px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .steps li{padding:8px 0 34px 96px;min-height:106px}
+ .steps li::before{top:0;bottom:0;left:34px;right:auto;border-top:0;border-left:4px dashed var(--gold)}
+}
+@media(max-width:820px){
+ .points{grid-template-columns:minmax(0,1fr);padding:8px 0}
+ .points div{padding:16px 0;margin-inline:22px}
+ .points div+div{border-left:0;border-top:2px solid #c98406}
+ .faq .wrap,.reach,.serv{grid-template-columns:minmax(0,1fr)}
+ .serv img{height:100%;min-height:190px;aspect-ratio:auto}
+ .serv article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
+}
+@media(max-width:600px){
+ body{padding-bottom:72px}
+ .brand img{width:56px}
+ .hero{min-height:calc(100svh - 149px);align-items:flex-start}.hero .wrap{padding-block:36px}
+ .photo img{top:auto;bottom:72px;width:100%;height:58%;-webkit-mask-image:linear-gradient(transparent,#000 38%);mask-image:linear-gradient(transparent,#000 38%)}
+ .hero .btn{flex:1 1 100%}
+ form{grid-template-columns:minmax(0,1fr)}
+ .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
+ .bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:no-preference){
+ /* slow zoom, drifting the way the ship is heading */
+ .photo img{animation:sail 18s ease-in-out infinite alternate}
+ @keyframes sail{from{transform:scale(1.06) translate(-2%,1.5%)}to{transform:scale(1.18) translate(3%,-2%)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.900a8.100 8.100 0 1 1-4.200 15l-.4-.2-2.700.7.7-2.600-.2-.4A8.100 8.100 0 0 1 12 3.900ZM8.300 7.300c-.3 0-.7.1-1 .5-.4.4-1.100 1-1.100 2.500s1.100 2.900 1.300 3.100c.1.200 2.100 3.300 5.200 4.500 2.600 1 3.100.8 3.700.7.6 0 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400l-.6-.4-2-1c-.3-.1-.5-.1-.7.2l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.1-.3 0-.4.200-.6l.4-.5.3-.5v-.5l-1-2.200c-.200-.600-.500-.500-.700-.600h-.6Z"/></symbol>
+ <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6.600 2.500 9.800 3l1.200 5-2.300 1.800a13 13 0 0 0 5.500 5.500L16 13l5 1.200.5 3.200c.1 2-1.600 4.100-3.600 4.100C9.700 21.500 2.500 14.300 2.500 6.100c0-2 2.100-3.700 4.100-3.600Z"/></symbol>
+</svg>
+
+<div class="photo"><img src="assets/hero-ship.png" width="612" height="408" alt="Container ship sailing across open blue sea" fetchpriority="high"></div>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#main"><img src="assets/logo.png" width="268" height="226" alt=""><span><b>Sun Cargo</b><span>Packers and Movers</span></span></a>
+  <nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a href="#process">How It Works</a><a href="#why">Why Us</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Contact</a></nav>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg></button>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+ <div class="wrap">
+  <h1>Cargo between Chennai and Andaman</h1>
+  <p>Plus home shifting and local transport within Andaman.</p>
+  <div class="acts">
+   <a class="btn gold" href="#contact">Contact us</a>
+   <a class="btn white" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp us</a>
+  </div>
+ </div>
+</section>
+
+<div class="over">
+<section class="band" id="services">
+ <div class="wrap">
+  <div class="head"><h2>One team for your home, goods and transport</h2><p>Choose a service and we will plan the full journey, on land and by sea.</p></div>
+  <div class="serv">
+   <article class="s1"><img src="assets/service-home.jpg" width="1000" height="550" loading="lazy" alt="Family packing boxes together at home"><div><h3>Home Shifting</h3><p>Furniture, appliances and household items, packed and moved to your new home within Andaman.</p><a href="#contact" data-s="Home Shifting: within Andaman">Enquire about home shifting</a></div></article>
+   <article class="s2"><img src="assets/service-logistics.jpg" width="1000" height="550" loading="lazy" alt="Stacked shipping containers under a port crane"><div><h3>Logistics</h3><p>Shop stock and business goods moved by sea between Chennai and Andaman, both ways.</p><a href="#contact" data-s="Logistics: Chennai to Andaman">Enquire about logistics</a></div></article>
+   <article class="s3"><img src="assets/service-transport.jpg" width="1000" height="550" loading="lazy" alt="Goods truck on a green, misty road"><div><h3>Transport</h3><p>Local road transport for your goods within Andaman.</p><a href="#contact" data-s="Transport: within Andaman">Enquire about transport</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="band route" id="process">
+ <div class="wrap">
+  <div class="head"><h2>How Logistics works</h2><p>Five steps from Chennai to Andaman, or Andaman to Chennai.</p></div>
+  <ol class="steps">
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17H6zM9 2.500h6V6H9zM9 11h6M9 15h4"/></svg><h3>Survey</h3><p>We check what you are sending and tell you the price.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.500 12 3l9 4.500v9L12 21l-9-4.500zM3 7.500 12 12l9-4.500M12 12v9"/></svg><h3>Pack</h3><p>Our team packs and labels your goods at your door.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h15M5 8l5-4M16 4v6M12.500 10h7v5h-7zM2 21h20"/></svg><h3>Port</h3><p>A truck takes everything to the port for loading.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18l-2.500 5h-13zM6 14V9h12v5M10 9V5h4v4M2 22q2.500-1.500 5 0t5 0 5 0 5 0"/></svg><h3>Ship</h3><p>Your goods cross the Bay of Bengal by cargo ship.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M5.500 10v10.500h13V10M9 15l2.300 2.300L15.500 13"/></svg><h3>Deliver</h3><p>We bring them from the port to the delivery address.</p></li>
+  </ol>
+ </div>
+</section>
+
+<!-- Why Us: kept in the menu, hidden on the page until it is redesigned -->
+<section class="band" id="why" hidden>
+ <div class="wrap">
+  <div class="view"><img src="assets/why-road.jpg" width="2000" height="1100" loading="lazy" alt="White goods truck driving on a country road"><h2>Your goods stay with one team</h2></div>
+  <dl class="points">
+   <div><dt>Safe and secure packing</dt><dd>Packed for the road, the port and the sea journey.</dd></div>
+   <div><dt>Fast and reliable transport</dt><dd>Pickup, port and delivery planned together.</dd></div>
+   <div><dt>Door to door service</dt><dd>Offices in both Chennai and Sri Vijaya Puram (Port Blair).</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="band faq" id="faq">
+ <div class="wrap">
+  <div><h2>Questions before you book</h2><p style="margin-top:14px">Draft answers, to be confirmed by Sun Cargo before launch.</p><a class="btn white" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp</a></div>
+  <div>
+   <details open><summary>How long does it take?</summary><p>Logistics between Chennai and Andaman depends on the sailing date, port handling and weather. Home shifting within Andaman depends on the distance and how much you are moving. We share the expected dates when we confirm your booking.</p></details>
+   <details><summary>Do you pack everything for me?</summary><p>Yes. Our team can pack your household items at your door. Tell us about fragile or valuable things in advance.</p></details>
+   <details><summary>What if something is damaged?</summary><p>Ask us about damage cover before you book. We will explain what is covered and how to make a claim.</p></details>
+   <details><summary>What can't be shipped?</summary><p>Dangerous goods such as gas cylinders, fuel and fireworks need special handling or cannot be sent. Check with us if you are not sure.</p></details>
+   <details><summary>How is the price decided?</summary><p>Mainly by the amount of goods, the packing needed and the pickup and delivery addresses. Contact us and we will tell you the price.</p></details>
+   <details><summary>Can you move my bike or car?</summary><p>Call us with the vehicle model and route, and we will tell you what is possible.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Contact us</h2><p>Send us a message or call the office near you. We will get back to you.</p></div>
+  <div class="reach">
+  <div class="ask">
+   <form id="form" novalidate>
+    <div><label for="name">Name</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+    <div><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+    <div><label for="email">Email <i>(optional)</i></label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+    <div><label for="service">Service and route</label><select id="service"><option>Logistics: Chennai to Andaman</option><option>Logistics: Andaman to Chennai</option><option>Home Shifting: within Andaman</option><option>Transport: within Andaman</option><option>Other</option></select></div>
+    <div class="wide"><label for="message">Message</label><textarea id="message" rows="4" maxlength="1000" aria-describedby="e-message" placeholder="Tell us how we can help"></textarea><p class="err" id="e-message"></p></div>
+    <div class="wide"><button class="btn gold">Send message</button><p class="note">We use your details only to reply to you.</p></div>
+   </form>
+   <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your message.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New message</button></div></div>
+  </div>
+  <div class="branch">
+   <article><h3>Chennai</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
+   <article><h3>Andaman</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
+  </div>
+  </div>
+ </div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap"><p><b>Sun Cargo Packers and Movers</b><br>Logistics between Chennai and Andaman. Home shifting and transport within Andaman.</p><p>Safe move and grow your business</p><p>© 2026 Sun Cargo Packers and Movers. Design preview.</p></div></footer>
+
+<div class="bar"><a class="btn gold" href="tel:+919840233238"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>Call</a><a class="btn wa" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
+
+<script>
+{
+ // Provisional: confirm with the client which number uses WhatsApp.
+ const WHATSAPP='919840233238';
+ const $=id=>document.getElementById(id);
+ const wa=text=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+ document.querySelectorAll('[data-wa]').forEach(a=>a.href=wa('Hi, I want to know about your services.'));
+
+ const setMenu=open=>{$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',open)};
+ $('menu').addEventListener('click',()=>setMenu(!$('nav').classList.contains('open')));
+ $('nav').addEventListener('click',()=>setMenu(false));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+ document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{$('service').value=a.dataset.s}));
+
+ const mobile=()=>$('phone').value.replace(/\D/g,'').replace(/^(?:91|0)(?=\d{10}$)/,'');
+ const rules={
+  name:()=>$('name').value.trim().length<2?'Enter your name.':'',
+  phone:()=>/^[6-9]\d{9}$/.test(mobile())?'':'Enter a 10-digit mobile number.',
+  email:()=>$('email').value.trim()&&!/^\S+@\S+\.\S+$/.test($('email').value.trim())?'Check the email address.':'',
+  message:()=>$('message').value.trim()?'':'Enter your message.'
+ };
+ const check=id=>{const m=rules[id]();$('e-'+id).textContent=m;$(id).setAttribute('aria-invalid',!!m);return !m};
+ for(const id in rules)$(id).addEventListener('input',()=>{if($('e-'+id).textContent)check(id)});
+
+ $('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const bad=Object.keys(rules).filter(id=>!check(id));
+  if(bad.length){$(bad[0]).focus();return}
+  const lines=['Hi Sun Cargo,','Name: '+$('name').value.trim(),'Mobile: '+mobile()];
+  if($('email').value.trim())lines.push('Email: '+$('email').value.trim());
+  lines.push('Service: '+$('service').value,'Message: '+$('message').value.trim());
+  $('sendwa').href=wa(lines.join('\n'));
+  $('form').hidden=true;$('done').hidden=false;$('done').focus();
+ });
+ $('again').addEventListener('click',()=>{$('form').reset();$('done').hidden=true;$('form').hidden=false;$('name').focus()});
+}
+</script>
+</body>
+</html>
