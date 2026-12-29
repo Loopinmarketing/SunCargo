@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sun Cargo homepage</title>
-<meta name="claude:search" content="Homepage design preview for a packers and movers business shipping goods between Chennai and Andaman and moving homes within Andaman. A photo of a container ship at sea leads into a contact form, services, moving steps, photos, FAQ and branch contacts. Navy, gold and sky blue website mock-up.">
-<meta name="description" content="Logistics between Chennai and Andaman, plus home shifting and local transport within Andaman. Sun Cargo Packers and Movers.">
+<meta name="claude:search" content="Homepage design preview for a packers and movers business moving homes, goods and vehicles between Chennai and Andaman. A photo of a container ship at sea leads into a contact form, services, moving steps, photos, FAQ and branch contacts. Navy, gold and sky blue website mock-up.">
+<meta name="description" content="Home shifting, logistics and vehicle transport between Chennai and Andaman. Sun Cargo Packers and Movers helps with packing, pickup, shipping and delivery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Red+Hat+Display:wght@700;800;900&display=swap">
@@ -55,8 +55,9 @@ svg{display:block}
 /* Hero */
 .hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - 77px))}
 .hero .wrap{width:100%;padding-block:48px}
-.hero h1{max-width:9.5em;text-wrap:wrap}
-.hero p{font-size:clamp(18px,1.6vw,21px);font-weight:500;margin:16px 0 26px;max-width:19em}
+.hero h1{max-width:10.5em;font-size:clamp(32px,3.700vw,50px);text-wrap:wrap}
+.hero p+p{margin-top:-14px}
+.hero p{font-size:18px;font-weight:500;margin:16px 0 26px;max-width:24em}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 /* navy tint so text stays readable while the ship shows through */
 .over{color:#fff;background:linear-gradient(rgba(7,31,80,0),rgba(7,31,80,.68) 180px)}
@@ -64,7 +65,8 @@ svg{display:block}
 
 /* Contact form */
 form,.done{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,34px)}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.c2{grid-column:span 2}.c3{grid-column:span 3}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
 .wide{grid-column:1/-1}
 label,legend{display:block;font-weight:600;font-size:16px;margin-bottom:6px;padding:0}
 label i{font-style:normal;font-weight:400;color:var(--soft)}
@@ -79,18 +81,20 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 [hidden]{display:none!important}
 
 /* Services */
-.head{display:grid;gap:12px;max-width:44em;margin-bottom:clamp(28px,4vw,48px)}
+.head{display:grid;gap:12px;max-width:46em;margin-bottom:clamp(28px,4vw,48px)}
 .head p{color:var(--soft);font-size:18px}
 .serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .serv article{border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .serv img{display:block;width:100%;height:auto;aspect-ratio:20/11;object-fit:cover}
+.serv p b{display:block;margin-bottom:4px}
+.serv p{font-size:16px;line-height:1.5}
 .serv div{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
 .serv a{margin-top:auto;font-weight:700;padding:12px 0 4px;text-underline-offset:5px;text-decoration-thickness:2px}
 .s1{background:var(--gold);color:var(--deep)}.s2{background:var(--navy);color:#fff}.s3{background:var(--sky);color:var(--deep)}
 
 /* Menu link lands on the heading, with all three cards in view */
 #services{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
-@media(min-width:821px) and (max-height:680px){
+@media(min-width:821px) and (max-height:820px){
  #services .head{max-width:none;margin-bottom:22px;gap:8px}
  #services .serv img{aspect-ratio:5/2}
  #services .serv div{padding-block:18px 20px}
@@ -120,7 +124,8 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 .faq .wrap>div:last-child{background:#fff;color:var(--ink);border-radius:20px;padding:6px clamp(18px,2.500vw,32px)}
 .faq details:last-child{border-bottom:0}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
-.faq .btn{margin-top:22px}
+.faq .btn{margin-top:18px}
+.faq h2+p{margin-top:14px}.faq h3{margin:26px 0 6px}
 details{border-bottom:1.5px solid #5f9fc4}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:800 20px/1.3 "Red Hat Display",sans-serif}
 summary::-webkit-details-marker{display:none}
@@ -138,12 +143,14 @@ details p{padding:0 40px 22px 0;max-width:62ch}
 .branch{display:grid;gap:20px}
 #contact{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
 @media(min-width:821px){
- #contact .head{margin-bottom:20px;gap:8px}
+ #contact .head{max-width:none;margin-bottom:14px;gap:3px}
+ #contact .head p{font-size:17px}
+ #contact textarea{min-height:72px;height:72px}
  #contact form{padding:22px 26px;gap:12px 18px}
  #contact .branch{gap:14px}
- #contact .branch article{padding:16px 24px 18px;gap:6px}
+ #contact .branch article{padding:13px 24px 15px;gap:4px}
  #contact .branch h3{font-size:26px}
- #contact .branch .btn{min-height:44px;padding-block:8px}
+ #contact .branch .btn{min-height:42px;padding-block:7px}
 }
 .branch article{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;gap:10px}
 .branch h3{font-size:30px;color:var(--navy)}
@@ -151,15 +158,21 @@ details p{padding:0 40px 22px 0;max-width:62ch}
 .tel{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:auto}
 .tel a{font:800 23px/1.3 "Red Hat Display",sans-serif;text-decoration:none;padding:7px 0;white-space:nowrap}
 .tel a:hover{text-decoration:underline}
-footer{background:rgba(7,31,80,.92);color:#d3e4f8;padding-block:36px;font-size:16px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
-footer b{color:#fff}
-footer p:last-child{flex-basis:100%;font-size:14px}
+footer{background:rgba(7,31,80,.92);color:#d3e4f8;padding-block:44px 28px;font-size:16px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,4fr);gap:28px clamp(28px,5vw,72px)}
+footer b{color:#fff;font-size:17px}
+footer .name{font:800 23px/1.2 "Red Hat Display",sans-serif}
+footer p{margin-top:10px;max-width:30em}
+footer .tag{color:var(--gold);font-weight:700}
+footer a{color:#fff;text-decoration:none}footer a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+footer nav{display:grid;grid-template-columns:repeat(2,max-content);gap:4px 32px;align-content:start}footer nav b{grid-column:1/-1;margin-bottom:4px}footer nav a{padding:5px 0}
+.reachus{display:grid;gap:6px;align-content:start;justify-items:start}.reachus a{display:flex;align-items:center;gap:10px;padding:5px 0;font-weight:600;overflow-wrap:anywhere}
+footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;margin:0;max-width:none;font-size:14px}
 /* Floating WhatsApp button; phones use the bottom bar instead */
 .float{position:fixed;right:24px;bottom:24px;z-index:25;display:flex;align-items:center;gap:10px;text-decoration:none;pointer-events:none;animation:float-in .6s cubic-bezier(.2,0,0,1) 1s both}
 .float i{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:auto;transition:transform .25s cubic-bezier(.2,0,0,1),box-shadow .25s ease-out}
 .float i::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;opacity:0;animation:float-pulse 4s ease-out 2.5s infinite}
-.float svg{width:32px;height:32px;fill:currentColor}
+.float svg{width:35px;height:35px;fill:currentColor}
 .float span{padding:8px 14px;border-radius:99px;background:var(--deep);border:1px solid #35528c;color:#fff;font-size:15px;font-weight:600;white-space:nowrap;opacity:0;transform:translateX(10px);transition:opacity .25s ease-out,transform .25s cubic-bezier(.2,0,0,1)}
 .float:hover i,.float:focus-visible i{transform:scale(1.08);box-shadow:0 12px 28px rgba(37,211,102,.35)}
 .float:hover span,.float:focus-visible span{opacity:1;transform:none}
@@ -194,7 +207,8 @@ footer p:last-child{flex-basis:100%;font-size:14px}
  .hero{min-height:calc(100svh - 149px);align-items:flex-start}.hero .wrap{padding-block:36px}
  .photo img{top:auto;bottom:72px;width:100%;height:58%;-webkit-mask-image:linear-gradient(transparent,#000 38%);mask-image:linear-gradient(transparent,#000 38%)}
  .hero .btn{flex:1 1 100%}
- form{grid-template-columns:minmax(0,1fr)}
+ form{grid-template-columns:minmax(0,1fr)}.c2,.c3{grid-column:auto}
+ footer .wrap{grid-template-columns:minmax(0,1fr)}
  .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
  .bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
 }
@@ -210,7 +224,7 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.900a8.100 8.100 0 1 1-4.200 15l-.4-.2-2.700.7.7-2.600-.2-.4A8.100 8.100 0 0 1 12 3.900ZM8.300 7.300c-.3 0-.7.1-1 .5-.4.4-1.100 1-1.100 2.500s1.100 2.900 1.300 3.100c.1.200 2.100 3.300 5.200 4.500 2.600 1 3.100.8 3.700.7.6 0 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400l-.6-.4-2-1c-.3-.1-.5-.1-.7.2l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.1-.3 0-.4.200-.6l.4-.5.3-.5v-.5l-1-2.200c-.200-.600-.500-.500-.700-.600h-.6Z"/></symbol>
+ <symbol id="i-wa" viewBox="-1.500 -1.500 27 27"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6.600 2.500 9.800 3l1.200 5-2.300 1.800a13 13 0 0 0 5.500 5.500L16 13l5 1.200.5 3.200c.1 2-1.600 4.100-3.600 4.100C9.700 21.500 2.500 14.300 2.500 6.100c0-2 2.100-3.700 4.100-3.600Z"/></symbol>
 </svg>
 
@@ -227,11 +241,12 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 <main id="main">
 <section class="hero" id="home">
  <div class="wrap">
-  <h1>Cargo between Chennai and Andaman</h1>
-  <p>Plus home shifting and local transport within Andaman.</p>
+  <h1>Moving from Chennai to Andaman? We've Got It Covered.</h1>
+  <p>Whether you're shifting your home, sending business goods or transporting a vehicle, we'll help you get everything where it needs to be.</p>
+  <p>From packing and pickup to shipping and delivery, we take care of the journey.</p>
   <div class="acts">
-   <a class="btn gold" href="#contact">Contact us</a>
-   <a class="btn white" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp us</a>
+   <a class="btn gold" href="#contact">Contact Us</a>
+   <a class="btn white" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
   </div>
  </div>
 </section>
@@ -239,24 +254,24 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 <div class="over">
 <section class="band" id="services">
  <div class="wrap">
-  <div class="head"><h2>One team for your home, goods and transport</h2><p>Choose a service and we will plan the full journey, on land and by sea.</p></div>
+  <div class="head"><h2>One Team for Your Home, Goods and Transport</h2><p>Every move is different. Sometimes it's an entire household, sometimes it's a business shipment, and sometimes it's just a vehicle that needs to reach the islands. Whatever you're sending, we're here to help make the process easier.</p></div>
   <div class="serv">
-   <article class="s1"><img src="assets/service-home.jpg" width="1000" height="550" loading="lazy" alt="Family packing boxes together at home"><div><h3>Home Shifting</h3><p>Furniture, appliances and household items, packed and moved to your new home within Andaman.</p><a href="#contact" data-s="Home Shifting: within Andaman">Enquire about home shifting</a></div></article>
-   <article class="s2"><img src="assets/service-logistics.jpg" width="1000" height="550" loading="lazy" alt="Stacked shipping containers under a port crane"><div><h3>Logistics</h3><p>Shop stock and business goods moved by sea between Chennai and Andaman, both ways.</p><a href="#contact" data-s="Logistics: Chennai to Andaman">Enquire about logistics</a></div></article>
-   <article class="s3"><img src="assets/service-transport.jpg" width="1000" height="550" loading="lazy" alt="Goods truck on a green, misty road"><div><h3>Transport</h3><p>Local road transport for your goods within Andaman.</p><a href="#contact" data-s="Transport: within Andaman">Enquire about transport</a></div></article>
+   <article class="s1"><img src="assets/service-home.jpg" width="1000" height="550" loading="lazy" alt="Family packing boxes together at home"><div><h3>Home Shifting</h3><p><b>Moving your home? Let's make it easier.</b> From furniture and appliances to everyday household belongings, we help pack and move your things safely between Chennai and Andaman.</p><a href="#contact" data-s="Home Shifting">Enquire About Home Shifting &rarr;</a></div></article>
+   <article class="s2"><img src="assets/service-logistics.jpg" width="1000" height="550" loading="lazy" alt="Stacked shipping containers under a port crane"><div><h3>Logistics</h3><p><b>Business goods that need to reach the islands?</b> We handle the movement of shop stock, commercial goods and other business shipments between Chennai and Andaman. Whether it's a regular shipment or a one-time requirement, let's plan the right way to move it.</p><a href="#contact" data-s="Logistics">Enquire About Logistics &rarr;</a></div></article>
+   <article class="s3"><img src="assets/service-transport.jpg" width="1000" height="550" loading="lazy" alt="Goods truck on a green, misty road"><div><h3>Transport</h3><p><b>Need to send a vehicle to Andaman?</b> We arrange transport for cars, bikes and other vehicles between Chennai and Andaman. Tell us what you need to move, and we'll help you understand the process.</p><a href="#contact" data-s="Vehicle Transport">Enquire About Transport &rarr;</a></div></article>
   </div>
  </div>
 </section>
 
 <section class="band route" id="process">
  <div class="wrap">
-  <div class="head"><h2>How Logistics works</h2><p>Five steps from Chennai to Andaman, or Andaman to Chennai.</p></div>
+  <div class="head"><h2>From Chennai to Andaman, Here's How It Works</h2><p>Shipping things between the mainland and the islands involves a few steps. Here's what happens after you get in touch with us.</p></div>
   <ol class="steps">
-   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17H6zM9 2.500h6V6H9zM9 11h6M9 15h4"/></svg><h3>Survey</h3><p>We check what you are sending and tell you the price.</p></li>
-   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.500 12 3l9 4.500v9L12 21l-9-4.500zM3 7.500 12 12l9-4.500M12 12v9"/></svg><h3>Pack</h3><p>Our team packs and labels your goods at your door.</p></li>
-   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h15M5 8l5-4M16 4v6M12.500 10h7v5h-7zM2 21h20"/></svg><h3>Port</h3><p>A truck takes everything to the port for loading.</p></li>
-   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18l-2.500 5h-13zM6 14V9h12v5M10 9V5h4v4M2 22q2.500-1.500 5 0t5 0 5 0 5 0"/></svg><h3>Ship</h3><p>Your goods cross the Bay of Bengal by cargo ship.</p></li>
-   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M5.500 10v10.500h13V10M9 15l2.300 2.300L15.500 13"/></svg><h3>Deliver</h3><p>We bring them from the port to the delivery address.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17H6zM9 2.500h6V6H9zM9 11h6M9 15h4"/></svg><h3>01. Survey</h3><p>First, we understand what you need to send. We'll check the items, quantity and delivery location before discussing the next steps.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.500 12 3l9 4.500v9L12 21l-9-4.500zM3 7.500 12 12l9-4.500M12 12v9"/></svg><h3>02. Packing</h3><p>Once everything is planned, your goods are packed and prepared for transportation. We make sure they're ready for the journey.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h15M5 8l5-4M16 4v6M12.500 10h7v5h-7zM2 21h20"/></svg><h3>03. Port</h3><p>Your shipment is taken to the port and prepared for loading onto the vessel.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18l-2.500 5h-13zM6 14V9h12v5M10 9V5h4v4M2 22q2.500-1.500 5 0t5 0 5 0 5 0"/></svg><h3>04. Shipping</h3><p>Your goods travel by sea from the mainland to Andaman, following the planned shipping schedule.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M5.500 10v10.500h13V10M9 15l2.300 2.300L15.500 13"/></svg><h3>05. Delivery</h3><p>Once the shipment reaches Andaman, we coordinate the next step to get your goods to the intended delivery address.</p></li>
   </ol>
  </div>
 </section>
@@ -275,36 +290,37 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 
 <section class="band faq" id="faq">
  <div class="wrap">
-  <div><h2>Questions before you book</h2><p style="margin-top:14px">Draft answers, to be confirmed by Sun Cargo before launch.</p><a class="btn gold" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp</a></div>
+  <div><h2>Questions Before You Book?</h2><p>Planning a shipment can bring up a lot of questions. Here are a few things you might want to know before getting started.</p><h3>Still have questions?</h3><p>Not sure where to start? Just send us a message. Our team will help you understand the process.</p><a class="btn gold" data-wa href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask Us on WhatsApp</a></div>
   <div>
-   <details open><summary>How long does it take?</summary><p>Logistics between Chennai and Andaman depends on the sailing date, port handling and weather. Home shifting within Andaman depends on the distance and how much you are moving. We share the expected dates when we confirm your booking.</p></details>
-   <details><summary>Do you pack everything for me?</summary><p>Yes. Our team can pack your household items at your door. Tell us about fragile or valuable things in advance.</p></details>
-   <details><summary>What if something is damaged?</summary><p>Ask us about damage cover before you book. We will explain what is covered and how to make a claim.</p></details>
-   <details><summary>What can't be shipped?</summary><p>Dangerous goods such as gas cylinders, fuel and fireworks need special handling or cannot be sent. Check with us if you are not sure.</p></details>
-   <details><summary>How is the price decided?</summary><p>Mainly by the amount of goods, the packing needed and the pickup and delivery addresses. Contact us and we will tell you the price.</p></details>
-   <details><summary>Can you move my bike or car?</summary><p>Call us with the vehicle model and route, and we will tell you what is possible.</p></details>
+   <details open><summary>How long does shipping from Chennai to Andaman take?</summary><p>The time depends on the vessel schedule, port handling and the type of shipment. Once we understand your requirements, we'll give you an estimated timeline before confirming your booking.</p></details>
+   <details><summary>Do you pack everything for me?</summary><p>Yes. We can help with packing your household items and other goods before transportation. Let us know what you're planning to send so we can discuss the packing requirements.</p></details>
+   <details><summary>What if something gets damaged?</summary><p>We recommend discussing the nature of your goods and packing requirements with our team before booking. We'll explain the available precautions and any applicable coverage.</p></details>
+   <details><summary>What items can I send to Andaman?</summary><p>Household belongings, business goods and eligible vehicles can be transported. Some items may have shipping restrictions or require special handling. Please check with us before booking.</p></details>
+   <details><summary>How is the transportation price calculated?</summary><p>The cost depends on what you're sending, the quantity or size of the shipment, packing requirements and the transportation route. Share your details with us and we'll help you with a suitable quotation.</p></details>
+   <details><summary>Can you move my bike or car?</summary><p>Yes, we handle vehicle transportation enquiries too. Share the vehicle details and your preferred route with us so we can check the available arrangements.</p></details>
   </div>
  </div>
 </section>
 
 <section class="band contact" id="contact">
  <div class="wrap">
-  <div class="head"><h2>Contact us</h2><p>Send us a message or call the office near you. We will get back to you.</p></div>
+  <div class="head"><h2>Planning a Move? Let's Talk.</h2><p>Tell us what you need to move and where it's going. Whether it's household belongings, business goods or a vehicle, get in touch with our team to discuss the details.</p><p>Fill in the form below or call us directly. We'll get back to you and help you take the next step.</p></div>
   <div class="reach">
   <div class="ask">
    <form id="form" novalidate>
-    <div><label for="name">Name</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-    <div><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
-    <div><label for="email">Email <i>(optional)</i></label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
-    <div><label for="service">Service and route</label><select id="service"><option>Logistics: Chennai to Andaman</option><option>Logistics: Andaman to Chennai</option><option>Home Shifting: within Andaman</option><option>Transport: within Andaman</option><option>Other</option></select></div>
-    <div class="wide"><label for="message">Message</label><textarea id="message" rows="4" maxlength="1000" aria-describedby="e-message" placeholder="Tell us how we can help"></textarea><p class="err" id="e-message"></p></div>
-    <div class="wide"><button class="btn gold">Send message</button><p class="note">We use your details only to reply to you.</p></div>
+    <div class="c2"><label for="name">Name</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+    <div class="c2"><label for="phone">Mobile Number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+    <div class="c2"><label for="email">Email Address <i>(Optional)</i></label><input id="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+    <div class="c3"><label for="service">What do you need help with?</label><select id="service"><option>Home Shifting</option><option>Logistics</option><option>Vehicle Transport</option><option>Other Enquiry</option></select></div>
+    <div class="c3"><label for="route">From and To</label><select id="route"><option>Chennai to Andaman</option><option>Andaman to Chennai</option></select></div>
+    <div class="wide"><label for="message">Message</label><textarea id="message" rows="3" maxlength="1000" aria-describedby="e-message"></textarea><p class="err" id="e-message"></p></div>
+    <div class="wide"><button class="btn gold">Send Enquiry</button><p class="note">Your details will only be used to respond to your enquiry.</p></div>
    </form>
-   <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your message.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New message</button></div></div>
+   <div class="done" id="done" tabindex="-1" hidden><h3>Thank you for your enquiry.</h3><p>Want a faster reply? Send the same details on WhatsApp.</p><p class="note">Design preview: this form is not connected yet, so nothing was sent.</p><div class="acts"><a class="btn wa" id="sendwa" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Continue on WhatsApp</a><button class="btn white" id="again" type="button">New enquiry</button></div></div>
   </div>
   <div class="branch">
-   <article><h3>Chennai</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
-   <article><h3>Andaman</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
+   <article><h3>Chennai Office</h3><address>No.341 Sivagami Transport, S.N. Chetty Street, Opp IOC and BP Petrol Pump, Near Kasimedu Graveyard, Tondiarpet, Chennai - 600081</address><div class="tel"><a href="tel:+919840233238">98402 33238</a><a href="tel:+919840530215">98405 30215</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=S.N.+Chetty+Street+Tondiarpet+Chennai+600081">Open in Google Maps</a></article>
+   <article><h3>Andaman Office</h3><address>Prem Nagar Junction, Sri Vijaya Puram - 744102</address><div class="tel"><a href="tel:+919474280777">94742 80777</a><a href="tel:+919932080666">99320 80666</a></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Prem+Nagar+Junction+Port+Blair+744102">Open in Google Maps</a></article>
   </div>
   </div>
  </div>
@@ -312,7 +328,12 @@ footer p:last-child{flex-basis:100%;font-size:14px}
 </div>
 </main>
 
-<footer><div class="wrap"><p><b>Sun Cargo Packers and Movers</b><br>Logistics between Chennai and Andaman. Home shifting and transport within Andaman.</p><p>Safe move and grow your business</p><p>© 2026 Sun Cargo Packers and Movers. Design preview.</p></div></footer>
+<footer><div class="wrap">
+ <div><b class="name">Sun Cargo Packers and Movers</b><p>Making home shifting, goods transportation and logistics between Chennai and Andaman easier.</p><p class="tag">Your Goods. Our Responsibility.</p></div>
+ <nav aria-label="Quick links"><b>Quick Links</b><a href="#home">Home</a><a href="#services">Services</a><a href="#process">How It Works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+ <div class="reachus"><b>Get in touch</b><a data-wa href="#contact" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>94742 80777</a><a href="mailto:suncargopb2026@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.600l-10 6.200L2 6.600V6a1 1 0 0 1 1-1Zm-1 4 9.500 5.900a1 1 0 0 0 1 0L22 9v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V9Z"/></svg>suncargopb2026@gmail.com</a></div>
+ <p class="copy">© 2026 Sun Cargo Packers and Movers. All Rights Reserved.</p>
+</div></footer>
 
 <a class="float" data-wa href="#contact" target="_blank" rel="noopener" aria-label="Chat with Sun Cargo on WhatsApp"><span aria-hidden="true">Chat with us</span><i><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
 
@@ -349,7 +370,7 @@ footer p:last-child{flex-basis:100%;font-size:14px}
   if(bad.length){$(bad[0]).focus();return}
   const lines=['Hi Sun Cargo,','Name: '+$('name').value.trim(),'Mobile: '+mobile()];
   if($('email').value.trim())lines.push('Email: '+$('email').value.trim());
-  lines.push('Service: '+$('service').value,'Message: '+$('message').value.trim());
+  lines.push('Service: '+$('service').value,'Route: '+$('route').value,'Message: '+$('message').value.trim());
   $('sendwa').href=wa(lines.join('\n'));
   $('form').hidden=true;$('done').hidden=false;$('done').focus();
  });
