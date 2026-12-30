@@ -1,0 +1,8 @@
+/* Editing screen only: dark background so the white text can be read while editing. */
+body{background:#0b2a5c}
+.editor-styles-wrapper .hero{min-height:480px}
+.hero,.band{background:#0b2a5c}
+.editor-post-title,.edit-post-visual-editor__post-title-wrapper{color:#fff}
+.top nav{position:static!important}
+.is-root-container>.hero,.is-root-container>.band{max-width:none!important;margin-block:0!important}
+.hero+.band{background:#0b2a5c}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": false,
+    "layout": { "contentSize": "760px", "wideSize": "1240px" },
+    "spacing": { "blockGap": null },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "navy", "name": "Navy", "color": "#0b2f73" },
+        { "slug": "deep", "name": "Deep navy", "color": "#071f50" },
+        { "slug": "gold", "name": "Gold", "color": "#f7ae24" },
+        { "slug": "sky", "name": "Sky blue", "color": "#a9dcf5" },
+        { "slug": "white", "name": "White", "color": "#ffffff" },
+        { "slug": "ink", "name": "Dark text", "color": "#0c1f42" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "slug": "figtree", "name": "Figtree", "fontFamily": "Figtree, system-ui, sans-serif" },
+        { "slug": "red-hat", "name": "Red Hat Display", "fontFamily": "\"Red Hat Display\", Figtree, sans-serif" }
+      ]
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ]
+}
