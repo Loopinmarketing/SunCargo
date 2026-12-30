@@ -15,7 +15,7 @@ A single-page website I designed and developed for **Sun Cargo Packers and Mover
 I am building this project end to end as the developer, with **Loopin Marketing**:
 
 - 📋 Planned the page and its requirements
-- 🎨 Designed and coded the full page by hand (no page builder, no framework)
+- 🎨 Designed and coded the full page (no page builder, no framework)
 - 🔁 Improved the design step by step from the client's feedback
 - ⚙️ Set up GitHub and automatic deployment on Vercel
 - 🧪 Tested at desktop, tablet and phone screen sizes
