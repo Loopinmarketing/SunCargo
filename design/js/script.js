@@ -11,6 +11,9 @@
   a.target='_blank';a.rel='noopener';
  });
 
+ // People who switch off animations see a still picture of the ship.
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){$('ship').autoplay=false;$('ship').pause()}
+
  const setMenu=open=>{$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',open)};
  $('menu').addEventListener('click',()=>setMenu(!$('nav').classList.contains('open')));
  $('nav').addEventListener('click',()=>setMenu(false));

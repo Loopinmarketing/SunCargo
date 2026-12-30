@@ -36,9 +36,9 @@ svg{display:block}
 .menu{display:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);color:var(--navy);cursor:pointer}
 .menu svg{margin:auto}
 
-/* Ship photo: fixed behind the whole page */
+/* Ship video: fixed behind the whole page */
 .photo{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--deep)}
-.photo img{position:absolute;left:38%;top:0;display:block;width:82%;max-width:none;height:100%;object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.photo video{position:absolute;left:38%;top:0;display:block;width:82%;max-width:none;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
 
 /* Hero */
 .hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - 77px))}
@@ -188,7 +188,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
 }
 @media(max-width:820px){
  /* ship sits below the hero text on tablets and phones */
- .photo img{left:0;top:auto;bottom:-18%;width:100%;height:76%;object-position:8% 50%;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}
+ .photo video{left:0;top:auto;bottom:0;width:100%;height:48%;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}
  .hero{align-items:flex-start}
  .vs thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  .vs,.vs tbody{display:block}
@@ -213,10 +213,5 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  form{grid-template-columns:minmax(0,1fr)}
  footer .wrap{grid-template-columns:minmax(0,1fr)}
  .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
-}
-@media(prefers-reduced-motion:no-preference){
- /* slow zoom, drifting the way the ship is heading */
- .photo img{animation:sail 18s ease-in-out infinite alternate}
- @keyframes sail{from{transform:scale(1.06) translate(-2%,1.5%)}to{transform:scale(1.18) translate(3%,-2%)}}
 }
 @media(prefers-reduced-motion:reduce){.float,.float i::after{animation:none}html{scroll-behavior:auto}}
