@@ -56,7 +56,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ## ✨ Features
 
-- 🎬 Moving container ship video behind the whole page: 4K on laptops, a lighter Full HD version on phones
+- 🚢 Container ship that sails from top to bottom behind the whole page, on laptop and phone
 - 🎨 Navy, gold and sky blue design that matches the Sun Cargo logo
 - 📦 3 services: Logistics, Transport, Home Shifting
 - 🎯 Clicking "Enquire" on a service opens the contact form with that service already selected
@@ -70,7 +70,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 🗺️ Google Maps button for each office
 - 📧 Email links open Gmail on computers and the mail app on phones
 - 📌 Sticky header with smooth scrolling and a mobile menu
-- ♿ Video and animations are switched off for "reduce motion" users
+- ♿ Animations are switched off for "reduce motion" users
 - 📱 Fully responsive on phone, tablet and desktop
 
 ---
@@ -82,7 +82,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 | Change text, services, FAQ or office details | `design/index.html` |
 | Change colours, fonts or spacing | `design/css/style.css` |
 | Change the WhatsApp number used by the buttons | `WHATSAPP` in `design/js/script.js` |
-| Change photos or the ship video | `design/assets/` |
+| Change photos, the ship or the sea | `design/assets/` |
 
 ---
 
@@ -92,7 +92,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - CSS
 - JavaScript (no framework)
 - Google Fonts (Red Hat Display, Figtree)
-- FFmpeg (video preparation)
+- CSS animations
 - Vercel hosting
 - Git and GitHub
 
@@ -130,9 +130,8 @@ git push
 SunCargo/
 ├── design/
 │   ├── assets/
-│   │   ├── hero-ship-4k.mp4
-│   │   ├── hero-ship-1080.mp4
-│   │   ├── hero-ship-poster.webp
+│   │   ├── sea.webp
+│   │   ├── ship.webp
 │   │   ├── logo.png
 │   │   ├── service-home.jpg
 │   │   ├── service-logistics.jpg
@@ -151,7 +150,7 @@ SunCargo/
 
 ## 📊 How It Works
 
-1. 🚢 A visitor opens the page and sees the ship video and the main message
+1. 🚢 A visitor opens the page and sees the moving ship and the main message
 2. 📦 They pick Logistics, Transport or Home Shifting
 3. ✉️ The contact form opens with that service selected
 4. 💬 They send the details on WhatsApp, or call the Chennai or Andaman office
@@ -195,7 +194,6 @@ Developed with **Loopin Marketing**: [loopinmarketing.com](https://loopinmarketi
 
 ## 🙏 Credits
 
-- Ship video: Alexander Bobrov on [Pexels](https://www.pexels.com/video/aerial-footage-of-a-cargo-ship-at-sea-loaded-with-containers-2943126/)
 - Logistics and Transport photos: [Unsplash](https://unsplash.com)
 
 ---

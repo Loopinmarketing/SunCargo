@@ -36,9 +36,15 @@ svg{display:block}
 .menu{display:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);color:var(--navy);cursor:pointer}
 .menu svg{margin:auto}
 
-/* Ship video: fixed behind the whole page */
+/* Sea and ship: fixed behind the whole page. The ship sails from top to bottom. */
 .photo{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--deep)}
-.photo video{position:absolute;left:38%;top:0;display:block;width:82%;max-width:none;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.sea{--in:-112cqh;position:absolute;left:38%;right:0;top:77px;bottom:0;overflow:hidden;container-type:size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.sea::before{content:"";position:absolute;inset:-1024px 0 0 -1024px;background:url(../assets/sea.webp);animation:drift 60s linear infinite}
+.sea::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(2,22,34,.72),rgba(2,22,34,0) 62%)}
+.sea img{position:absolute;z-index:1;top:0;left:50%;height:112cqh;width:auto;max-width:none;margin-left:-28.2cqh;animation:sail 19s linear -6s infinite}
+/* starts again as soon as the ship has left the screen */
+@keyframes sail{0%{transform:translateY(var(--in));opacity:0}4%,95%{opacity:1}100%{transform:translateY(71cqh);opacity:0}}
+@keyframes drift{to{transform:translate(1024px,1024px)}}
 
 /* Hero */
 .hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - 77px))}
@@ -188,7 +194,10 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
 }
 @media(max-width:820px){
  /* ship sits below the hero text on tablets and phones */
- .photo video{left:0;top:auto;bottom:0;width:100%;height:48%;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}
+ .sea{--in:-92cqh;left:0;top:auto;height:48%;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}
+ /* "Still have questions?" comes after the last question */
+ .faq .wrap>div:first-child{display:contents}
+ .faq .still{order:1}.faq .still h3{margin-top:0}
  .hero{align-items:flex-start}
  .vs thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  .vs,.vs tbody{display:block}
@@ -202,6 +211,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .faq .wrap,.reach,.serv{grid-template-columns:minmax(0,1fr)}
  .serv img{height:100%;min-height:190px;aspect-ratio:auto}
  .serv article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
+ .serv .s2 img{height:auto;min-height:0;aspect-ratio:20/11} /* keeps the whole car and bike in view */
 }
 @media(max-width:600px){
  .calls{grid-template-columns:minmax(0,1fr)}
@@ -214,4 +224,4 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  footer .wrap{grid-template-columns:minmax(0,1fr)}
  .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
 }
-@media(prefers-reduced-motion:reduce){.float,.float i::after{animation:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.sea::before{animation:none}.sea img{animation:none;transform:translateY(-12cqh)}.float,.float i::after{animation:none}html{scroll-behavior:auto}}
