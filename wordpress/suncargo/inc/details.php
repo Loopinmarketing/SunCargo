@@ -8,7 +8,7 @@ defined( 'ABSPATH' ) || exit;
 function suncargo_detail_fields() {
 	return array(
 		'General' => array(
-			'whatsapp' => array( 'WhatsApp number', 'tel', '94742 80777', 'Used by every WhatsApp button.' ),
+			'whatsapp' => array( 'WhatsApp number', 'tel', '94742 80777', 'Used by every WhatsApp button. +91 is added by itself.' ),
 			'email'    => array( 'Email address', 'email', 'suncargopb2026@gmail.com', 'Shown on the website. Contact form messages are sent here too.' ),
 			'services' => array( 'Services in the contact form', 'textarea', "Logistics\nTransport\nHome Shifting\nOther", 'One on each line.' ),
 			'ship'     => array( 'Ship picture', 'image', '', 'Optional. Use a picture with a transparent background, ship pointing down. Leave empty for the original ship.' ),
@@ -48,6 +48,11 @@ function suncargo_detail( $key ) {
 function suncargo_full_number( $phone ) {
 	$digits = ltrim( preg_replace( '/\D/', '', $phone ), '0' );
 	return 10 === strlen( $digits ) ? '91' . $digits : $digits;
+}
+
+/** How a number is shown: 98402 33238 becomes +91 98402 33238. */
+function suncargo_phone_text( $phone ) {
+	return 10 === strlen( ltrim( preg_replace( '/\D/', '', $phone ), '0' ) ) ? '+91 ' . ltrim( trim( $phone ), '0' ) : $phone;
 }
 
 function suncargo_tel_url( $phone ) {

@@ -62,7 +62,7 @@ function suncargo_block_calls() {
 	foreach ( array( 'chennai', 'andaman' ) as $office ) {
 		$phone = suncargo_detail( "{$office}_phone1" );
 		if ( $phone ) {
-			$html .= sprintf( '<a href="%s">%s<span>%s Office<b>%s</b></span></a>', esc_url( suncargo_tel_url( $phone ) ), suncargo_icon( 'phone' ), esc_html( suncargo_detail( "{$office}_name" ) ), esc_html( $phone ) );
+			$html .= sprintf( '<a href="%s">%s<span>%s Office<b>%s</b></span></a>', esc_url( suncargo_tel_url( $phone ) ), suncargo_icon( 'phone' ), esc_html( suncargo_detail( "{$office}_name" ) ), esc_html( suncargo_phone_text( $phone ) ) );
 		}
 	}
 	return '<div class="calls">' . $html . '</div>';
@@ -75,7 +75,7 @@ function suncargo_block_offices() {
 		foreach ( array( 'phone1', 'phone2' ) as $key ) {
 			$phone = suncargo_detail( "{$office}_$key" );
 			if ( $phone ) {
-				$phones .= sprintf( '<a href="%s">%s</a>', esc_url( suncargo_tel_url( $phone ) ), esc_html( $phone ) );
+				$phones .= sprintf( '<a href="%s">%s</a>', esc_url( suncargo_tel_url( $phone ) ), esc_html( suncargo_phone_text( $phone ) ) );
 			}
 		}
 		$map   = suncargo_detail( "{$office}_map" );
@@ -93,7 +93,7 @@ function suncargo_block_offices() {
 function suncargo_block_footer() {
 	$html = '<b>Get in touch</b>';
 	if ( suncargo_detail( 'whatsapp' ) ) {
-		$html .= sprintf( '<a href="%s" target="_blank" rel="noopener">%s%s</a>', esc_url( suncargo_whatsapp_url() ), suncargo_icon( 'whatsapp' ), esc_html( suncargo_detail( 'whatsapp' ) ) );
+		$html .= sprintf( '<a href="%s" target="_blank" rel="noopener">%s%s</a>', esc_url( suncargo_whatsapp_url() ), suncargo_icon( 'whatsapp' ), esc_html( suncargo_phone_text( suncargo_detail( 'whatsapp' ) ) ) );
 	}
 	$email = suncargo_detail( 'email' );
 	$html .= sprintf( '<a href="mailto:%s">%s%s</a>', esc_attr( $email ), suncargo_icon( 'mail' ), esc_html( $email ) );
