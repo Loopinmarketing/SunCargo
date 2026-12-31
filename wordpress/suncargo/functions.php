@@ -12,7 +12,7 @@ require __DIR__ . '/inc/enquiries.php';    // Contact form and saved enquiries.
 require __DIR__ . '/inc/home-content.php'; // First content of the home page and section patterns.
 
 function suncargo_font_url() {
-	return 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Red+Hat+Display:wght@700;800;900&display=swap';
+	return 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Red+Hat+Display:wght@700;800;900&display=swap';
 }
 
 /** Version number that changes whenever the file changes, so browsers load the new one. */

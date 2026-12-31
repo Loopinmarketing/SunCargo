@@ -29,9 +29,9 @@ svg{display:block}
 .brand b{display:block;font:900 27px/1 "Red Hat Display",sans-serif;color:var(--navy)}
 .brand span span{font-size:16px;font-weight:600;color:var(--soft)}
 .top nav{display:flex;align-items:center;gap:24px;white-space:nowrap}
-.top nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.top nav a{text-decoration:none;font-weight:800;padding:10px 0}
 .top nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
-.top nav .cta{background:var(--gold);color:var(--deep);border-radius:12px;padding:11px 22px;font-weight:700}
+.top nav .cta{background:var(--gold);color:var(--deep);border-radius:12px;padding:11px 22px;font-weight:800}
 .top nav .cta:hover{background:#ffbf47;color:var(--deep);text-decoration:none}
 .menu{display:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);color:var(--navy);cursor:pointer}
 .menu svg{margin:auto}
