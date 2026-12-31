@@ -16,6 +16,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 - 📋 Planned the page and its requirements
 - 🎨 Designed and coded the full page (no page builder, no framework)
+- 🧩 Built a matching WordPress theme so the client can edit the content
 - 🔁 Improved the design step by step from the client's feedback
 - ⚙️ Set up GitHub and automatic deployment on Vercel
 - 🧪 Tested at desktop, tablet and phone screen sizes
@@ -79,7 +80,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 📞 Tap-to-call numbers for the Chennai and Andaman offices
 - 🗺️ Google Maps button for each office
 - 📧 Email links open Gmail on computers and the mail app on phones
-- 📌 Sticky header with smooth scrolling and a mobile menu
+- 📌 Sticky header with smooth scrolling, a mobile menu and links to Home, Services, About Us, How It Works, Why Us, FAQ and Contact
 - ♿ Animations are switched off for "reduce motion" users
 - 📱 Fully responsive on phone, tablet and desktop
 
@@ -96,6 +97,19 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ---
 
+## 🧩 WordPress Theme
+
+The `wordpress/suncargo` folder is a WordPress theme with the same design, ready for the final site.
+
+- ✏️ Text, photos, services, reviews and FAQ can be edited in the WordPress editor
+- ☎️ Phone numbers, WhatsApp, email and addresses are changed in one place: **Sun Cargo → Contact details**
+- 📥 Contact form messages are saved in WordPress under **Enquiries**
+- 🛡️ The form has spam protection
+
+To install it, zip the `suncargo` folder, then in WordPress go to **Appearance → Themes → Add New Theme → Upload Theme** and activate it.
+
+---
+
 ## 🛠️ Tech Stack
 
 - HTML
@@ -103,6 +117,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - JavaScript (no framework)
 - Google Fonts (Red Hat Display, Figtree)
 - CSS animations
+- WordPress block theme (PHP)
 - Vercel hosting
 - Git and GitHub
 
@@ -153,6 +168,16 @@ SunCargo/
 │   │   └── script.js
 │   └── index.html
 ├── screenshots/
+├── wordpress/
+│   └── suncargo/
+│       ├── assets/
+│       ├── inc/
+│       ├── parts/
+│       ├── templates/
+│       ├── functions.php
+│       ├── screenshot.png
+│       ├── style.css
+│       └── theme.json
 ├── README.md
 └── vercel.json
 ```
@@ -171,8 +196,9 @@ SunCargo/
 ## 🗓️ Next Steps
 
 - 🌐 Connect the client's own domain
-- 📥 Connect the contact form so enquiries arrive by email
-- 📝 Let the client edit the content from WordPress
+- 🧩 Install the WordPress theme on the client's Hostinger hosting
+- 📥 Set up email so contact form enquiries reach the client's inbox
+- 📝 Give the client a login to edit the content
 
 ---
 
