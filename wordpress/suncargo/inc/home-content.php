@@ -104,15 +104,16 @@ function suncargo_sections( $images = array() ) {
 		$faq[] = sprintf( "<!-- wp:details%s -->\n<details class=\"wp-block-details\"%s><summary>%s</summary>%s</details>\n<!-- /wp:details -->", $open ? ' {"showContent":true}' : '', $open ? ' open' : '', $question, suncargo_text( $answer ) );
 	}
 
-	// Sample boxes with made-up names. Only real customer reviews should replace them.
+	// Real customer reviews, in their own words.
 	$reviews = array();
-	foreach ( array( 'Karthik Raja' => 'Logistics', 'Priya Lakshmi' => 'Transport', 'Senthil Kumar' => 'Home Shifting', 'Divya Ramesh' => 'Logistics', 'Arun Prakash' => 'Transport' ) as $name => $service ) {
-		$reviews[] = suncargo_group( array(
-			suncargo_text( 'Sample', 'sample' ),
-			suncargo_text( '☆☆☆☆☆', 'stars' ),
-			suncargo_text( "The customer's own words about their move go here.", 'said' ),
-			suncargo_text( "<strong>$name</strong><br>$service", 'who' ),
-		), 'review', 'article' );
+	foreach ( array(
+		'Arjun Kumar' => 'Really good service. The team was helpful and my cargo reached safely. Overall a smooth experience.',
+		'Priya S' => 'Had a nice experience with them. Quick response and everything was handled properly.',
+		'Mohammed Rizwan' => 'Good service and reasonable pricing. The staff were supportive throughout the process.',
+		'Naveen Raj' => 'Reliable service. They kept me updated and handled my shipment with care.',
+		'Bharath' => 'Had a really good experience with their cargo service. The team was friendly and helpful, and everything went smoothly. My shipment reached safely. Happy with the service!',
+	) as $name => $said ) {
+		$reviews[] = suncargo_group( array( suncargo_text( $said, 'said' ), suncargo_text( "<strong>$name</strong>", 'who' ) ), 'review', 'article' );
 	}
 
 	$band = function ( $anchor, $inner, $class = '' ) {
@@ -130,14 +131,15 @@ function suncargo_sections( $images = array() ) {
 			$head( 'One Team for Your Home, Goods and Transport', "Every move is different. Sometimes it's an entire household, sometimes it's a business shipment, and sometimes it's just a vehicle that needs to reach the islands. Whatever you're sending, we're here to help make the process easier." ),
 			suncargo_group( $cards, 'serv' ),
 		) ) ),
-		'about'    => array( 'Managing Director', $band( 'about', array(
+		'about'    => array( 'About us', $band( 'about', array(
 			suncargo_group( array(
-				suncargo_image( $img( 'managing-director' ), 'U. Mohamed Rafiq, Managing Director, at an office desk' ),
+				suncargo_image( $img( 'managing-director' ), 'U. Mohamed Rafiq, Founder and Managing Director, at an office desk' ),
 				suncargo_group( array(
-					suncargo_heading( '25 Years of Experience in Logistics' ),
-					suncargo_text( 'U. Mohamed Rafiq brings 25 years of experience in logistics to Sun Cargo Packers and Movers.' ),
-					suncargo_text( 'That experience guides how we plan, pack and ship every move between Chennai and Andaman.' ),
-					suncargo_text( '<strong>U. Mohamed Rafiq</strong><br>Managing Director', 'lead-name' ),
+					suncargo_heading( 'About Us' ),
+					suncargo_text( "Founded by U. Mohamed Rafiq, with over 20 years of experience in the cargo industry, our journey is built on hard work, trust and a passion for delivering reliable service." ),
+					suncargo_text( "Over the years, we've learned that cargo is more than just moving shipments. It's about understanding people's needs, handling every delivery with care and keeping our promises." ),
+					suncargo_text( "With experience, dedication and a customer-first approach, we continue to make cargo services simpler, smoother and more dependable." ),
+					suncargo_text( '<strong>U. Mohamed Rafiq</strong><br>Founder and Managing Director', 'lead-name' ),
 				), 'lead-text' ),
 			), 'lead' ),
 		) ) ),
@@ -151,7 +153,7 @@ function suncargo_sections( $images = array() ) {
 			'<!-- wp:suncargo/call-buttons /-->',
 		) ) ),
 		'reviews'  => array( 'Customer reviews', $band( 'reviews', array(
-			$head( 'What Our Customers Say', 'These are sample boxes with sample names. Real customer reviews will be added here.' ),
+			suncargo_group( suncargo_heading( 'What Our Customers Say' ), 'head' ),
 			suncargo_group( $reviews, 'rev' ),
 		), 'reviews' ) ),
 		'faq'      => array( 'Questions', $band( 'faq', array(

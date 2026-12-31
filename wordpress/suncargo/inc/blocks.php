@@ -41,6 +41,10 @@ add_action( 'init', function () {
 
 	register_block_style( 'core/button', array( 'name' => 'gold', 'label' => 'Yellow', 'is_default' => true ) );
 	register_block_style( 'core/button', array( 'name' => 'white', 'label' => 'White' ) );
+	// For a review with a rating: add a paragraph with ★★★★★ and the class "stars", then pick the rating under Styles.
+	foreach ( array( '5', '4.5', '4', '3.5', '3' ) as $rating ) {
+		register_block_style( 'core/paragraph', array( 'name' => 'stars-' . str_replace( '.', '-', $rating ), 'label' => "$rating stars" ) );
+	}
 } );
 
 function suncargo_block_brand() {

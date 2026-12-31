@@ -134,10 +134,14 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 .rev{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
 .review{position:relative;grid-column:span 2;display:flex;flex-direction:column;gap:10px;background:#fff;color:var(--ink);border-radius:20px;padding:24px 26px}
 .review:nth-child(5n+4),.review:nth-child(5n+5){grid-column:span 3}
-.review .stars{color:#b26a00;font-size:24px;line-height:1;letter-spacing:3px}
+/* --fill is the shaded part of the five stars */
+.review .stars{--fill:100%;width:max-content;font-size:27px;line-height:1;color:transparent;background:linear-gradient(90deg,#f0a000 var(--fill),#d3dce8 var(--fill));-webkit-background-clip:text;background-clip:text}
+.stars.is-style-stars-4-5{--fill:90%}
+.stars.is-style-stars-4{--fill:80%}
+.stars.is-style-stars-3-5{--fill:70%}
+.stars.is-style-stars-3{--fill:60%}
 .review .who{margin-top:auto;padding-top:8px;color:var(--soft);font-size:16px}
 .review .who strong{color:var(--navy);font:800 18px/1.4 "Red Hat Display",sans-serif}
-.review .sample{position:absolute;top:22px;right:24px;padding:3px 12px;border-radius:99px;background:var(--mist);color:var(--navy);font-size:14px;font-weight:700}
 
 /* FAQ */
 .faq .wrap>div:last-child{background:#fff;color:var(--ink);border-radius:20px;padding:6px clamp(18px,2.500vw,32px)}

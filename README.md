@@ -32,9 +32,9 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ![Services](screenshots/services.png)
 
-### 👔 Managing Director
+### 👔 About Us
 
-![Managing Director](screenshots/about.png)
+![About Us](screenshots/about.png)
 
 ### 🧭 How It Works
 
@@ -44,7 +44,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ![Why Us](screenshots/why-us.png)
 
-### 💬 Customer Reviews (sample boxes)
+### 💬 Customer Reviews
 
 ![Customer Reviews](screenshots/reviews.png)
 
@@ -68,10 +68,10 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 🎨 Navy, gold and sky blue design that matches the Sun Cargo logo
 - 📦 3 services: Logistics, Transport, Home Shifting
 - 🎯 Clicking "Enquire" on a service opens the contact form with that service already selected
-- 👔 Managing Director section with photo, name and experience
+- 👔 About Us section with the founder's photo and story
 - 🧭 5-step process: Survey, Packing and Moving, Port, Shipping, Delivery
 - ⭐ Comparison table that shows the move without us and with Sun Cargo
-- 💬 Customer review section with 5 sample boxes, ready for real reviews
+- 💬 Customer review section with 5 reviews
 - ❓ FAQ with 6 common questions that open and close
 - ✉️ Contact form that checks the name, mobile number, email and message
 - 💬 WhatsApp button that fills in the form details as a ready-to-send message
