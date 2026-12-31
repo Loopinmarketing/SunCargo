@@ -94,6 +94,9 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 }
 
 /* Managing Director */
+/* Menu link lands with the photo and all the text in view */
+#about{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(8px,(100vh - 617px)/2,var(--pad)) - var(--pad))}
+@media(max-width:820px){#about{scroll-margin-top:calc(8px - var(--pad))}}
 .lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
 .lead img{display:block;width:100%;height:auto;border-radius:20px}
 .lead-text{display:flex;flex-direction:column;gap:14px}
@@ -111,7 +114,8 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 .steps p{color:#fff;margin-top:6px;font-size:16px}
 
 /* Why: comparison and office numbers */
-#why{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
+#why{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(0px,(100vh - 589px)/2,var(--pad)) - var(--pad))}
+#process{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(0px,(100vh - 567px)/2,var(--pad)) - var(--pad))}
 #why .head{max-width:none;margin-bottom:22px;gap:6px}
 .vs{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;text-align:left;font-size:18px}
 .vs th,.vs td{padding:14px clamp(16px,2.200vw,30px)}
@@ -157,14 +161,14 @@ summary::after{content:"+";font-size:30px;line-height:.85;color:var(--navy)}
 details p{padding:0 40px 22px 0;max-width:62ch}
 
 /* Menu link centres the heading and all six questions on screen */
-#faq{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(5px,(100vh - 617px)/2,var(--pad)) - 11px - var(--pad))}
+#faq{--pad:clamp(56px,7vw,100px);scroll-margin-top:calc(clamp(5px,(100vh - 577px)/2,var(--pad)) - 11px - var(--pad))}
 @media(max-width:820px){#faq{scroll-margin-top:calc(9px - var(--pad))}}
 
 /* Contact */
 .ask form{height:100%;align-content:start}
 .reach{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px;align-items:stretch}
 .branch{display:grid;gap:20px}
-#contact{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
+#contact{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 680px)/2,64px))}
 @media(min-width:821px){
  #contact .head{margin-bottom:20px;gap:8px}
  #contact form{padding:22px 26px;gap:12px 18px}

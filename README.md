@@ -81,6 +81,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 🗺️ Google Maps button for each office
 - 📧 Email links open Gmail on computers and the mail app on phones
 - 📌 Sticky header with smooth scrolling, a mobile menu and links to Home, Services, About Us, How It Works, Why Us, FAQ and Contact
+- 🎯 Each menu link stops with its section neatly in view, so on a laptop the heading and content show together
 - ♿ Animations are switched off for "reduce motion" users
 - 📱 Fully responsive on phone, tablet and desktop
 
