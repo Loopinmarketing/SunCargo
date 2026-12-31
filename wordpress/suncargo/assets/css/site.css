@@ -1,6 +1,6 @@
-:root{color-scheme:light;--navy:#0b2f73;--deep:#071f50;--gold:#f7ae24;--sky:#a9dcf5;--mist:#e9f6fd;--ink:#0c1f42;--soft:#46587a;--line:#cbdcec;--red:#b3261e;--wa:#0f7a43}
+:root{--head:87px;color-scheme:light;--navy:#0b2f73;--deep:#071f50;--gold:#f7ae24;--sky:#a9dcf5;--mist:#e9f6fd;--ink:#0c1f42;--soft:#46587a;--line:#cbdcec;--red:#b3261e;--wa:#0f7a43}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 11px)}
 body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Red Hat Display",Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(34px,4.6vw,56px);font-weight:900;letter-spacing:-.02em}
@@ -23,11 +23,11 @@ svg{display:block}
 
 /* Header */
 .top{position:sticky;top:var(--bar,0px);z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:calc(var(--head) - 1px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand img{width:80px;height:auto}
-.brand b{display:block;font:900 27px/1 "Red Hat Display",sans-serif;color:var(--navy)}
-.brand span span{font-size:16px;font-weight:600;color:var(--soft)}
+.brand img{width:96px;height:auto}
+.brand b{display:block;font:900 33px/1 "Red Hat Display",sans-serif;color:var(--navy)}
+.brand span span{font-size:19px;font-weight:600;color:var(--soft)}
 .top nav{display:flex;align-items:center;gap:24px;white-space:nowrap}
 .top nav a{text-decoration:none;font-weight:800;padding:10px 0}
 .top nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
@@ -38,7 +38,7 @@ svg{display:block}
 
 /* Sea and ship: fixed behind the whole page. The ship sails from top to bottom. */
 .photo{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--deep)}
-.sea{--in:-112cqh;position:absolute;left:38%;right:0;top:77px;bottom:0;overflow:hidden;container-type:size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.sea{--in:-112cqh;position:absolute;left:38%;right:0;top:var(--head);bottom:0;overflow:hidden;container-type:size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
 .sea::before{content:"";position:absolute;inset:-1024px 0 0 -1024px;background:url(../sea.webp);animation:drift 60s linear infinite}
 .sea::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(2,22,34,.72),rgba(2,22,34,0) 62%)}
 .sea img{position:absolute;z-index:1;top:0;left:50%;height:112cqh;width:auto;max-width:none;margin-left:-28.2cqh;animation:sail 19s linear -6s infinite}
@@ -47,7 +47,7 @@ svg{display:block}
 @keyframes drift{to{transform:translate(1024px,1024px)}}
 
 /* Hero */
-.hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - 77px))}
+.hero{display:flex;align-items:center;color:#fff;min-height:max(520px,calc(100vh - var(--head)))}
 .hero .wrap{width:100%;padding-block:48px}
 .hero h1{max-width:10.5em;font-size:clamp(32px,3.700vw,50px);text-wrap:wrap}
 .hero p+p{margin-top:-14px}
@@ -90,9 +90,9 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 /* Menu link lands on the heading, with all three cards in view */
 #services{scroll-margin-top:calc(-6px - clamp(56px,7vw,100px) + clamp(0px,(100vh - 690px)/2,64px))}
 @media(min-width:821px) and (max-height:820px){
- #services .head{max-width:none;margin-bottom:22px;gap:8px}
+ #services .head{max-width:none;margin-bottom:14px;gap:8px}
  #services .serv img{aspect-ratio:5/2}
- #services .serv .card-text{padding-block:18px 20px}
+ #services .serv .card-text{padding-block:17px 18px}
 }
 
 /* Managing Director */
@@ -253,13 +253,14 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .calls{grid-template-columns:minmax(0,1fr)}
  .float{right:16px;bottom:16px}
  footer{padding-bottom:92px}
- .brand{gap:10px}.brand img{width:66px}.brand b{font-size:25px}.brand span span{font-size:15px}
- .hero{min-height:calc(100svh - 77px);align-items:flex-start}.hero .wrap{padding-block:36px}
+ :root{--head:77px}.brand{gap:10px}.brand img{width:78px}.brand b{font-size:29px}.brand span span{font-size:17px}
+ .hero{min-height:calc(100svh - var(--head));align-items:flex-start}.hero .wrap{padding-block:36px}
  .hero .wp-block-button{flex:1 1 100%}.hero .wp-block-button__link{width:100%}
  form{grid-template-columns:minmax(0,1fr)}
  footer .wrap{grid-template-columns:minmax(0,1fr)}
  .serv article{grid-template-columns:minmax(0,1fr)}.serv img{height:auto;aspect-ratio:20/11}
 }
+@media(max-width:350px){.brand img{width:62px}.brand b{font-size:25px}.brand span span{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.sea::before{animation:none}.sea img{animation:none;transform:translateY(-12cqh)}.float,.float i::after{animation:none}html{scroll-behavior:auto}}
 
 /* WordPress: the same look for buttons, menu, photos and questions added in the editor */
