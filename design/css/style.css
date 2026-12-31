@@ -122,6 +122,15 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
 .calls b{display:block;font:800 24px/1.2 "Red Hat Display",sans-serif;color:#fff}
 .calls a:hover{background:#143f92}
 
+/* Reviews: three boxes, then two wider ones */
+.rev{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.review{position:relative;grid-column:span 2;display:flex;flex-direction:column;gap:10px;background:#fff;color:var(--ink);border-radius:20px;padding:24px 26px}
+.review:nth-child(5n+4),.review:nth-child(5n+5){grid-column:span 3}
+.review .stars{color:#b26a00;font-size:24px;line-height:1;letter-spacing:3px}
+.review .who{margin-top:auto;padding-top:8px;color:var(--soft);font-size:16px}
+.review .who strong{color:var(--navy);font:800 18px/1.4 "Red Hat Display",sans-serif}
+.review .sample{position:absolute;top:22px;right:24px;padding:3px 12px;border-radius:99px;background:var(--mist);color:var(--navy);font-size:14px;font-weight:700}
+
 /* FAQ */
 .faq .wrap>div:last-child{background:#fff;color:var(--ink);border-radius:20px;padding:6px clamp(18px,2.500vw,32px)}
 .faq details:last-child{border-bottom:0}
@@ -208,7 +217,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .vs tbody tr .us,.vs tbody tr:last-child .us{border-radius:0 14px 14px 0}
  .vs tbody .us::before{display:none}
  .vs td::before,.vs tbody td.us[data-l]::before{all:unset;content:attr(data-l);display:block;font-size:14px;font-weight:600;margin-bottom:2px}
- .faq .wrap,.reach,.serv{grid-template-columns:minmax(0,1fr)}
+ .faq .wrap,.reach,.serv,.rev{grid-template-columns:minmax(0,1fr)}
+ .review:nth-child(n){grid-column:auto}
  .serv img{height:100%;min-height:190px;aspect-ratio:auto}
  .serv article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
  .serv .s2 img{height:auto;min-height:0;aspect-ratio:20/11} /* keeps the whole car and bike in view */

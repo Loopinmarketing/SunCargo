@@ -59,8 +59,8 @@ function suncargo_sections( $images = array() ) {
 
 	$cards = array();
 	foreach ( array(
-		array( 's1', 'service-logistics', 'Container ship at sea, loaded with containers', 'Logistics', "<strong>Business goods that need to reach the islands?</strong> We handle the movement of shop stock, commercial goods and other business shipments between Chennai and Andaman. Whether it's a regular shipment or a one-time requirement, let's plan the right way to move it." ),
-		array( 's2', 'service-transport', 'White car and a black motorbike', 'Transport', "<strong>Need to send a vehicle to Andaman?</strong> We arrange transport for cars, bikes and other vehicles between Chennai and Andaman. Tell us what you need to move, and we'll help you understand the process." ),
+		array( 's1', 'service-logistics', 'Front view of a container ship at a port, loaded with containers', 'Logistics', "<strong>Business goods that need to reach the islands?</strong> We handle the movement of shop stock, commercial goods and other business shipments between Chennai and Andaman. Whether it's a regular shipment or a one-time requirement, let's plan the right way to move it." ),
+		array( 's2', 'service-transport', 'Black Tata Nexon car and a black Honda Unicorn bike', 'Transport', "<strong>Need to send a vehicle to Andaman?</strong> We arrange transport for cars, bikes and other vehicles between Chennai and Andaman. Tell us what you need to move, and we'll help you understand the process." ),
 		array( 's3', 'service-home', 'Family packing boxes together at home', 'Home Shifting', "<strong>Moving your home? Let's make it easier.</strong> From furniture and appliances to everyday household belongings, we help pack and move your things safely between Chennai and Andaman." ),
 	) as $c ) {
 		$cards[] = suncargo_group( array(
@@ -104,6 +104,17 @@ function suncargo_sections( $images = array() ) {
 		$faq[] = sprintf( "<!-- wp:details%s -->\n<details class=\"wp-block-details\"%s><summary>%s</summary>%s</details>\n<!-- /wp:details -->", $open ? ' {"showContent":true}' : '', $open ? ' open' : '', $question, suncargo_text( $answer ) );
 	}
 
+	// Sample boxes. Only real customer reviews should replace them.
+	$reviews = array();
+	foreach ( array( 'Logistics', 'Transport', 'Home Shifting', 'Logistics', 'Transport' ) as $service ) {
+		$reviews[] = suncargo_group( array(
+			suncargo_text( 'Sample', 'sample' ),
+			suncargo_text( '☆☆☆☆☆', 'stars' ),
+			suncargo_text( "The customer's own words about their move go here.", 'said' ),
+			suncargo_text( "<strong>Customer name</strong><br>$service", 'who' ),
+		), 'review', 'article' );
+	}
+
 	$band = function ( $anchor, $inner, $class = '' ) {
 		return suncargo_group( suncargo_group( $inner, 'wrap' ), trim( "band $class" ), 'section', $anchor );
 	};
@@ -128,6 +139,10 @@ function suncargo_sections( $images = array() ) {
 			$table,
 			'<!-- wp:suncargo/call-buttons /-->',
 		) ) ),
+		'reviews'  => array( 'Customer reviews', $band( 'reviews', array(
+			$head( 'What Our Customers Say', 'These are sample boxes. Real customer reviews will be added here.' ),
+			suncargo_group( $reviews, 'rev' ),
+		), 'reviews' ) ),
 		'faq'      => array( 'Questions', $band( 'faq', array(
 			suncargo_group( array(
 				suncargo_group( array( suncargo_heading( 'Questions Before You Book?' ), suncargo_text( 'Planning a shipment can bring up a lot of questions. Here are a few things you might want to know before getting started.' ) ), 'faq-head' ),

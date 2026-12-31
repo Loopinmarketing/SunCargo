@@ -40,6 +40,10 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ![Why Us](screenshots/why-us.png)
 
+### 💬 Customer Reviews (sample boxes)
+
+![Customer Reviews](screenshots/reviews.png)
+
 ### ❓ FAQ
 
 ![FAQ](screenshots/faq.png)
@@ -62,6 +66,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 🎯 Clicking "Enquire" on a service opens the contact form with that service already selected
 - 🧭 5-step process: Survey, Packing and Moving, Port, Shipping, Delivery
 - ⭐ Comparison table that shows the move without us and with Sun Cargo
+- 💬 Customer review section with 5 sample boxes, ready for real reviews
 - ❓ FAQ with 6 common questions that open and close
 - ✉️ Contact form that checks the name, mobile number, email and message
 - 💬 WhatsApp button that fills in the form details as a ready-to-send message
@@ -194,7 +199,8 @@ Developed with **Loopin Marketing**: [loopinmarketing.com](https://loopinmarketi
 
 ## 🙏 Credits
 
-- Logistics and Transport photos: [Unsplash](https://unsplash.com)
+- Logistics ship and car photos: [Unsplash](https://unsplash.com)
+- Bike photo: Sree975 on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Honda_Unicorn.jpg), public domain
 
 ---
 
