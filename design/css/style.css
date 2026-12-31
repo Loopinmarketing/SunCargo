@@ -25,9 +25,9 @@ svg{display:block}
 .top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand img{width:66px;height:auto}
-.brand b{display:block;font:900 23px/1 "Red Hat Display",sans-serif;color:var(--navy)}
-.brand span span{font-size:14px;font-weight:600;color:var(--soft)}
+.brand img{width:80px;height:auto}
+.brand b{display:block;font:900 27px/1 "Red Hat Display",sans-serif;color:var(--navy)}
+.brand span span{font-size:16px;font-weight:600;color:var(--soft)}
 .top nav{display:flex;align-items:center;gap:24px;white-space:nowrap}
 .top nav a{text-decoration:none;font-weight:600;padding:10px 0}
 .top nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
@@ -244,7 +244,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .calls{grid-template-columns:minmax(0,1fr)}
  .float{right:16px;bottom:16px}
  footer{padding-bottom:92px}
- .brand img{width:56px}
+ .brand{gap:10px}.brand img{width:66px}.brand b{font-size:25px}.brand span span{font-size:15px}
  .hero{min-height:calc(100svh - 77px);align-items:flex-start}.hero .wrap{padding-block:36px}
  .hero .btn{flex:1 1 100%}
  form{grid-template-columns:minmax(0,1fr)}
