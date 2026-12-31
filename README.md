@@ -32,6 +32,10 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 
 ![Services](screenshots/services.png)
 
+### 👔 Managing Director
+
+![Managing Director](screenshots/about.png)
+
 ### 🧭 How It Works
 
 ![How It Works](screenshots/how-it-works.png)
@@ -64,6 +68,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 🎨 Navy, gold and sky blue design that matches the Sun Cargo logo
 - 📦 3 services: Logistics, Transport, Home Shifting
 - 🎯 Clicking "Enquire" on a service opens the contact form with that service already selected
+- 👔 Managing Director section with photo, name and experience
 - 🧭 5-step process: Survey, Packing and Moving, Port, Shipping, Delivery
 - ⭐ Comparison table that shows the move without us and with Sun Cargo
 - 💬 Customer review section with 5 sample boxes, ready for real reviews
@@ -138,6 +143,7 @@ SunCargo/
 │   │   ├── sea.webp
 │   │   ├── ship.webp
 │   │   ├── logo.png
+│   │   ├── managing-director.jpg
 │   │   ├── service-home.jpg
 │   │   ├── service-logistics.jpg
 │   │   └── service-transport.jpg

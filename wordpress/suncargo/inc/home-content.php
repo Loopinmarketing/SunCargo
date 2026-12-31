@@ -104,14 +104,14 @@ function suncargo_sections( $images = array() ) {
 		$faq[] = sprintf( "<!-- wp:details%s -->\n<details class=\"wp-block-details\"%s><summary>%s</summary>%s</details>\n<!-- /wp:details -->", $open ? ' {"showContent":true}' : '', $open ? ' open' : '', $question, suncargo_text( $answer ) );
 	}
 
-	// Sample boxes. Only real customer reviews should replace them.
+	// Sample boxes with made-up names. Only real customer reviews should replace them.
 	$reviews = array();
-	foreach ( array( 'Logistics', 'Transport', 'Home Shifting', 'Logistics', 'Transport' ) as $service ) {
+	foreach ( array( 'Karthik Raja' => 'Logistics', 'Priya Lakshmi' => 'Transport', 'Senthil Kumar' => 'Home Shifting', 'Divya Ramesh' => 'Logistics', 'Arun Prakash' => 'Transport' ) as $name => $service ) {
 		$reviews[] = suncargo_group( array(
 			suncargo_text( 'Sample', 'sample' ),
 			suncargo_text( '☆☆☆☆☆', 'stars' ),
 			suncargo_text( "The customer's own words about their move go here.", 'said' ),
-			suncargo_text( "<strong>Customer name</strong><br>$service", 'who' ),
+			suncargo_text( "<strong>$name</strong><br>$service", 'who' ),
 		), 'review', 'article' );
 	}
 
@@ -130,6 +130,17 @@ function suncargo_sections( $images = array() ) {
 			$head( 'One Team for Your Home, Goods and Transport', "Every move is different. Sometimes it's an entire household, sometimes it's a business shipment, and sometimes it's just a vehicle that needs to reach the islands. Whatever you're sending, we're here to help make the process easier." ),
 			suncargo_group( $cards, 'serv' ),
 		) ) ),
+		'about'    => array( 'Managing Director', $band( 'about', array(
+			suncargo_group( array(
+				suncargo_image( $img( 'managing-director' ), 'U. Mohamed Rafiq, Managing Director, at an office desk' ),
+				suncargo_group( array(
+					suncargo_heading( '25 Years of Experience in Logistics' ),
+					suncargo_text( 'U. Mohamed Rafiq brings 25 years of experience in logistics to Sun Cargo Packers and Movers.' ),
+					suncargo_text( 'That experience guides how we plan, pack and ship every move between Chennai and Andaman.' ),
+					suncargo_text( '<strong>U. Mohamed Rafiq</strong><br>Managing Director', 'lead-name' ),
+				), 'lead-text' ),
+			), 'lead' ),
+		) ) ),
 		'process'  => array( 'How it works', $band( 'process', array(
 			$head( "From Chennai to Andaman, Here's How It Works", "Shipping things between the mainland and the islands involves a few steps. Here's what happens after you get in touch with us." ),
 			suncargo_group( $steps, 'steps' ),
@@ -140,7 +151,7 @@ function suncargo_sections( $images = array() ) {
 			'<!-- wp:suncargo/call-buttons /-->',
 		) ) ),
 		'reviews'  => array( 'Customer reviews', $band( 'reviews', array(
-			$head( 'What Our Customers Say', 'These are sample boxes. Real customer reviews will be added here.' ),
+			$head( 'What Our Customers Say', 'These are sample boxes with sample names. Real customer reviews will be added here.' ),
 			suncargo_group( $reviews, 'rev' ),
 		), 'reviews' ) ),
 		'faq'      => array( 'Questions', $band( 'faq', array(
@@ -189,6 +200,7 @@ add_action( 'after_switch_theme', function () {
 		'service-logistics' => suncargo_import_image( 'service-logistics', 'Logistics' ),
 		'service-transport' => suncargo_import_image( 'service-transport', 'Transport' ),
 		'service-home'      => suncargo_import_image( 'service-home', 'Home Shifting' ),
+		'managing-director' => suncargo_import_image( 'managing-director', 'Managing Director' ),
 	) );
 	$admins = get_users( array( 'role' => 'administrator', 'number' => 1, 'fields' => 'ID' ) );
 	$id     = wp_insert_post( wp_slash( array(

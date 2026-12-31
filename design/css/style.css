@@ -93,6 +93,14 @@ form .note,.done p{color:var(--soft);margin:10px 0 0;max-width:none}
  #services .serv div{padding-block:18px 20px}
 }
 
+/* Managing Director */
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lead img{display:block;width:100%;height:auto;border-radius:20px}
+.lead-text{display:flex;flex-direction:column;gap:14px}
+.lead-text p{font-size:18px;color:#e3edfb}
+.lead-text .lead-name{margin-top:10px;padding-top:18px;border-top:1px solid #6d86b8}
+.lead-name strong{color:var(--gold);font:800 26px/1.3 "Red Hat Display",sans-serif}
+
 /* Process */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .steps li{position:relative;padding:92px 18px 0 0}
@@ -217,7 +225,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #35528c;padding-top:18px;marg
  .vs tbody tr .us,.vs tbody tr:last-child .us{border-radius:0 14px 14px 0}
  .vs tbody .us::before{display:none}
  .vs td::before,.vs tbody td.us[data-l]::before{all:unset;content:attr(data-l);display:block;font-size:14px;font-weight:600;margin-bottom:2px}
- .faq .wrap,.reach,.serv,.rev{grid-template-columns:minmax(0,1fr)}
+ .faq .wrap,.reach,.serv,.rev,.lead{grid-template-columns:minmax(0,1fr)}
  .review:nth-child(n){grid-column:auto}
  .serv img{height:100%;min-height:190px;aspect-ratio:auto}
  .serv article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
