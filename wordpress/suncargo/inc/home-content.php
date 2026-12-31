@@ -107,13 +107,17 @@ function suncargo_sections( $images = array() ) {
 	// Real customer reviews, in their own words.
 	$reviews = array();
 	foreach ( array(
-		'Arjun Kumar' => 'Really good service. The team was helpful and my cargo reached safely. Overall a smooth experience.',
-		'Priya S' => 'Had a nice experience with them. Quick response and everything was handled properly.',
-		'Mohammed Rizwan' => 'Good service and reasonable pricing. The staff were supportive throughout the process.',
-		'Naveen Raj' => 'Reliable service. They kept me updated and handled my shipment with care.',
-		'Bharath' => 'Had a really good experience with their cargo service. The team was friendly and helpful, and everything went smoothly. My shipment reached safely. Happy with the service!',
-	) as $name => $said ) {
-		$reviews[] = suncargo_group( array( suncargo_text( $said, 'said' ), suncargo_text( "<strong>$name</strong>", 'who' ) ), 'review', 'article' );
+		array( 'Arjun Kumar', '4-5', 'Really good service. The team was helpful and my cargo reached safely. Overall a smooth experience.' ),
+		array( 'Priya S', '5', 'Had a nice experience with them. Quick response and everything was handled properly.' ),
+		array( 'Mohammed Rizwan', '4', 'Good service and reasonable pricing. The staff were supportive throughout the process.' ),
+		array( 'Naveen Raj', '5', 'Reliable service. They kept me updated and handled my shipment with care.' ),
+		array( 'Bharath', '4-5', 'Had a really good experience with their cargo service. The team was friendly and helpful, and everything went smoothly. My shipment reached safely. Happy with the service!' ),
+	) as $r ) {
+		$reviews[] = suncargo_group( array(
+			suncargo_text( '★★★★★', "stars is-style-stars-$r[1]" ),
+			suncargo_text( $r[2], 'said' ),
+			suncargo_text( "<strong>$r[0]</strong>", 'who' ),
+		), 'review', 'article' );
 	}
 
 	$band = function ( $anchor, $inner, $class = '' ) {

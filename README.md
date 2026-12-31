@@ -71,7 +71,7 @@ I am building this project end to end as the developer, with **Loopin Marketing*
 - 👔 About Us section with the founder's photo and story
 - 🧭 5-step process: Survey, Packing and Moving, Port, Shipping, Delivery
 - ⭐ Comparison table that shows the move without us and with Sun Cargo
-- 💬 Customer review section with 5 reviews
+- 💬 Customer review section with 5 reviews and star ratings
 - ❓ FAQ with 6 common questions that open and close
 - ✉️ Contact form that checks the name, mobile number, email and message
 - 💬 WhatsApp button that fills in the form details as a ready-to-send message
